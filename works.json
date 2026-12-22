@@ -1,0 +1,1706 @@
+[
+ {
+  "id": "tosco-showreel-videos-lumi-the-last-letter-mp4",
+  "kind": "v",
+  "src": "tosco-showreel/videos/lumi-the-last-letter.mp4",
+  "title": "Lumi: The Last Letter",
+  "note": "2D character short.",
+  "link": "tosco-showreel/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 30.5,
+  "vertical": true,
+  "tags": [
+   "animation",
+   "youtube"
+  ]
+ },
+ {
+  "id": "tosco-showreel-videos-why-musk-spacex-shares-mp4",
+  "kind": "v",
+  "src": "tosco-showreel/videos/why-musk-spacex-shares.mp4",
+  "title": "Why Musk's SpaceX Shares",
+  "note": "A 6-minute cartoon explainer held together by one recurring character.",
+  "link": "tosco-showreel/",
+  "w": 1280,
+  "h": 720,
+  "dur": 356.1,
+  "vertical": false,
+  "tags": [
+   "animation",
+   "youtube",
+   "motion"
+  ]
+ },
+ {
+  "id": "tosco042-lake-at-dawn-final-mp4",
+  "kind": "v",
+  "src": "tosco042/lake-at-dawn/final.mp4",
+  "title": "Lake at Dawn",
+  "note": "One slow crane pullback; the sky turns from red to gold.",
+  "link": "tosco042/lake-at-dawn/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 10.0,
+  "vertical": false,
+  "tags": [
+   "motion",
+   "3d",
+   "animation"
+  ]
+ },
+ {
+  "id": "tosco042-samples-streak-mp4",
+  "kind": "v",
+  "src": "tosco042/samples/streak.mp4",
+  "title": "Streak",
+  "note": "A habit app, told through one drawn character.",
+  "link": "video-samples/saas-explainers/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 20.0,
+  "vertical": false,
+  "tags": [
+   "animation",
+   "saas",
+   "apps",
+   "motion"
+  ]
+ },
+ {
+  "id": "farmeth-github-io-media-full-blip-mp4",
+  "kind": "v",
+  "src": "FarmETH.github.io/media/full/blip.mp4",
+  "title": "Meet Blip",
+  "note": "A robot joins the office and finishes the week before lunch.",
+  "link": "video-samples/saas-explainers/",
+  "w": 1280,
+  "h": 720,
+  "dur": 10.041667,
+  "vertical": false,
+  "tags": [
+   "animation",
+   "saas",
+   "motion"
+  ]
+ },
+ {
+  "id": "tosco042-samples-halcyon-mp4",
+  "kind": "v",
+  "src": "tosco042/samples/halcyon.mp4",
+  "title": "Halcyon",
+  "note": "Night-city title sequence.",
+  "link": null,
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.0,
+  "vertical": false,
+  "tags": [
+   "motion",
+   "brand"
+  ]
+ },
+ {
+  "id": "tosco042-samples-josh-vector-studio-mp4",
+  "kind": "v",
+  "src": "tosco042/samples/josh-vector-studio.mp4",
+  "title": "Vector studio promo",
+  "note": "Hand-drawn notes and logo motion.",
+  "link": null,
+  "w": 1920,
+  "h": 1080,
+  "dur": 19.233333,
+  "vertical": false,
+  "tags": [
+   "motion",
+   "brand"
+  ]
+ },
+ {
+  "id": "tosco042-samples-on-the-road-mp4",
+  "kind": "v",
+  "src": "tosco042/samples/on-the-road.mp4",
+  "title": "On the road",
+  "note": "Animated map route.",
+  "link": null,
+  "w": 1920,
+  "h": 1080,
+  "dur": 10.0,
+  "vertical": false,
+  "tags": [
+   "motion",
+   "animation",
+   "youtube"
+  ]
+ },
+ {
+  "id": "tosco042-qisma-v2-s1-ar-916-mp4",
+  "kind": "v",
+  "src": "tosco042/qisma/v2_s1_ar_916.mp4",
+  "title": "Qisma teaser (Arabic)",
+  "note": "Right-to-left type and UI motion.",
+  "link": "tosco042/qisma/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.0,
+  "vertical": true,
+  "tags": [
+   "apps",
+   "motion",
+   "shorts"
+  ]
+ },
+ {
+  "id": "tosco042-qisma-v2-s2-en-916-mp4",
+  "kind": "v",
+  "src": "tosco042/qisma/v2_s2_en_916.mp4",
+  "title": "Qisma teasers",
+  "note": "Type and UI motion, English and Arabic.",
+  "link": "tosco042/qisma/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.0,
+  "vertical": true,
+  "tags": [
+   "apps",
+   "motion",
+   "shorts",
+   "saas"
+  ]
+ },
+ {
+  "id": "video-samples-tosco-bot-spine-preview-tosco-bot-preview-mp4",
+  "kind": "v",
+  "src": "video-samples/tosco-bot-spine/preview/tosco-bot_preview.mp4",
+  "title": "Tosco-Bot rig",
+  "note": "Spine 2D character rig and idle animation.",
+  "link": "video-samples/tosco-bot-spine/",
+  "w": 1080,
+  "h": 1080,
+  "dur": 5.0,
+  "vertical": false,
+  "tags": [
+   "animation"
+  ]
+ },
+ {
+  "id": "tosco042-talking-head-hoot-talking-mp4",
+  "kind": "v",
+  "src": "tosco042/talking-head/hoot-talking.mp4",
+  "title": "Hoot, a talking owl",
+  "note": "Face driven by ARKit's 52 blendshapes.",
+  "link": "tosco042/talking-head/",
+  "w": 1080,
+  "h": 1080,
+  "dur": 13.833333,
+  "vertical": false,
+  "tags": [
+   "animation",
+   "3d",
+   "ai-video"
+  ]
+ },
+ {
+  "id": "tosco042-scholarhawk-hawk-hawk-talking-mp4",
+  "kind": "v",
+  "src": "tosco042/scholarhawk/hawk/hawk-talking.mp4",
+  "title": "ScholarHawk guides",
+  "note": "Talking mascot characters, first pass.",
+  "link": "tosco042/scholarhawk/",
+  "w": 1080,
+  "h": 1080,
+  "dur": 10.233333,
+  "vertical": false,
+  "tags": [
+   "animation",
+   "ai-video",
+   "3d"
+  ]
+ },
+ {
+  "id": "vexora-logo-media-vexora-logo-rotating-mp4",
+  "kind": "v",
+  "src": "vexora-logo/media/Vexora_logo_rotating.mp4",
+  "title": "Vexora logo motion",
+  "note": "Rotating 3D logo mark.",
+  "link": "vexora-logo/",
+  "w": 1080,
+  "h": 1080,
+  "dur": 6.0,
+  "vertical": false,
+  "tags": [
+   "brand",
+   "3d",
+   "motion"
+  ]
+ },
+ {
+  "id": "video-samples-neoh-slides-neoh-01-animated-mp4",
+  "kind": "v",
+  "src": "video-samples/neoh/slides/neoh-01-animated.mp4",
+  "title": "Neoh carousel motion",
+  "note": "Animated social slide.",
+  "link": "video-samples/neoh/",
+  "w": 1080,
+  "h": 1350,
+  "dur": 6.0,
+  "vertical": true,
+  "tags": [
+   "motion",
+   "brand",
+   "shorts"
+  ]
+ },
+ {
+  "id": "tosco042-rive-pond",
+  "kind": "p",
+  "src": "tosco042/rive-pond/",
+  "title": "Pond prototype",
+  "note": "Rive art and motion direction (rough draft).",
+  "link": "tosco042/rive-pond/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "animation",
+   "motion",
+   "web"
+  ]
+ },
+ {
+  "id": "explainer-videos",
+  "kind": "p",
+  "src": "explainer-videos/",
+  "title": "Explainer editing",
+  "note": "Screen recordings cut to the voice, animated openings.",
+  "link": "explainer-videos/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "saas",
+   "motion"
+  ]
+ },
+ {
+  "id": "zhe05wf-ajy",
+  "kind": "y",
+  "src": "zhe05wf_AjY",
+  "title": "The perfect device? (live Short)",
+  "note": "On my channel @You_JustBuiltIt: 1.3K+ views in its first day.",
+  "link": "https://youtube.com/shorts/zhe05wf_AjY",
+  "w": 9,
+  "h": 16,
+  "dur": 0,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "fwy6jgch9sa",
+  "kind": "y",
+  "src": "fWY6jGCh9sA",
+  "title": "Impossibly Built (live Short)",
+  "note": "Nature-engineering Shorts on my channel, 1.2K+ views each.",
+  "link": "https://www.youtube.com/@ImpossiblyBuiltTV",
+  "w": 9,
+  "h": 16,
+  "dur": 0,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "farmeth-github-io-untold-in-60-baby-food-ransom-mp4",
+  "kind": "v",
+  "src": "FarmETH.github.io/untold-in-60/baby-food-ransom.mp4",
+  "title": "Untold in 60",
+  "note": "Animated history Short for my channel @untold60world.",
+  "link": "https://www.youtube.com/@untold60world",
+  "w": 1080,
+  "h": 1920,
+  "dur": 79.833333,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "youtube",
+   "animation",
+   "ai-video"
+  ]
+ },
+ {
+  "id": "farmeth-github-io-impossibly-built-videos-axolotl-mp4",
+  "kind": "v",
+  "src": "FarmETH.github.io/impossibly-built/videos/axolotl.mp4",
+  "title": "Impossibly Built: axolotl",
+  "note": "Unposted Short from the same channel.",
+  "link": "impossibly-built/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 55.633333,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "farmeth-github-io-impossibly-built-videos-cheetah-mp4",
+  "kind": "v",
+  "src": "FarmETH.github.io/impossibly-built/videos/cheetah.mp4",
+  "title": "Impossibly Built: cheetah",
+  "note": "Unposted Short.",
+  "link": "impossibly-built/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 57.566667,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "farmeth-github-io-impossibly-built-videos-great-white-shark-",
+  "kind": "v",
+  "src": "FarmETH.github.io/impossibly-built/videos/great-white-shark.mp4",
+  "title": "Impossibly Built: great white",
+  "note": "Unposted Short.",
+  "link": "impossibly-built/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 59.133333,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "farmeth-github-io-impossibly-built-videos-owl-mp4",
+  "kind": "v",
+  "src": "FarmETH.github.io/impossibly-built/videos/owl.mp4",
+  "title": "Impossibly Built: owl",
+  "note": "Unposted Short.",
+  "link": "impossibly-built/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 55.7,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "vexora-one-way-doors-vexora-one-way-doors-mp4",
+  "kind": "v",
+  "src": "vexora-one-way-doors/vexora_one_way_doors.mp4",
+  "title": "One-way doors",
+  "note": "Bezos on decisions you can't undo; the edit hangs on one image.",
+  "link": "vexora-one-way-doors/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 40.866667,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "talking-head",
+   "motion"
+  ]
+ },
+ {
+  "id": "vexora-crazy-edit-vexora-crazy-30s-mp4",
+  "kind": "v",
+  "src": "vexora-crazy-edit/vexora_crazy_30s.mp4",
+  "title": "Crazy (30s)",
+  "note": "Fast vertical edit.",
+  "link": "vexora-crazy-edit/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 30.0,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "talking-head"
+  ]
+ },
+ {
+  "id": "video-uploads-vexora-submission-better-hands-20s-mp4",
+  "kind": "v",
+  "src": "video-uploads/VEXORA_SUBMISSION_better_hands_20s.mp4",
+  "title": "Better hands",
+  "note": "Alex Karp in 20 seconds; each chart lands on its word.",
+  "link": "video-uploads/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 20.0,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "talking-head",
+   "motion"
+  ]
+ },
+ {
+  "id": "rubio-frontier-edit-video-mp4",
+  "kind": "v",
+  "src": "rubio-frontier-edit/video.mp4",
+  "title": "Frontier",
+  "note": "A speech with archive footage that shows what is said.",
+  "link": "rubio-frontier-edit/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 68.0,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "talking-head",
+   "youtube"
+  ]
+ },
+ {
+  "id": "tosco042-founder-shorts-1-empty-paper-mp4",
+  "kind": "v",
+  "src": "tosco042/founder-shorts/1-empty-paper.mp4",
+  "title": "Founder short: empty paper",
+  "note": "Practice re-cut from a long interview.",
+  "link": "tosco042/founder-shorts/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 34.56,
+  "vertical": true,
+  "tags": [
+   "talking-head",
+   "shorts"
+  ]
+ },
+ {
+  "id": "tosco042-founder-shorts-2-clown-castle-mp4",
+  "kind": "v",
+  "src": "tosco042/founder-shorts/2-clown-castle.mp4",
+  "title": "Founder short: clown castle",
+  "note": "Practice re-cut.",
+  "link": "tosco042/founder-shorts/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 34.92,
+  "vertical": true,
+  "tags": [
+   "talking-head",
+   "shorts"
+  ]
+ },
+ {
+  "id": "tosco042-founder-shorts-3-40000-messages-mp4",
+  "kind": "v",
+  "src": "tosco042/founder-shorts/3-40000-messages.mp4",
+  "title": "Founder short: 40,000 messages",
+  "note": "Practice re-cut.",
+  "link": "tosco042/founder-shorts/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 39.92,
+  "vertical": true,
+  "tags": [
+   "talking-head",
+   "shorts"
+  ]
+ },
+ {
+  "id": "tosco042-founder-shorts-4-999-things-mp4",
+  "kind": "v",
+  "src": "tosco042/founder-shorts/4-999-things.mp4",
+  "title": "Founder short: 999 things",
+  "note": "Practice re-cut.",
+  "link": "tosco042/founder-shorts/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 30.8,
+  "vertical": true,
+  "tags": [
+   "talking-head",
+   "shorts"
+  ]
+ },
+ {
+  "id": "linkedin-clips",
+  "kind": "p",
+  "src": "linkedin-clips/",
+  "title": "LinkedIn clips",
+  "note": "47 minutes in, four clips out: the moments I picked, and why.",
+  "link": "linkedin-clips/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "talking-head",
+   "shorts"
+  ]
+ },
+ {
+  "id": "gala-recap-sample-gala-recap-2026-mp4",
+  "kind": "v",
+  "src": "gala-recap-sample/gala-recap-2026.mp4",
+  "title": "Gala recap",
+  "note": "72-second cinematic event recap, French captions.",
+  "link": "gala-recap-sample/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 72.0,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "ads"
+  ]
+ },
+ {
+  "id": "lost-things-sample-boot-camp-re-edit-mp4",
+  "kind": "v",
+  "src": "lost-things-sample/boot-camp-re-edit.mp4",
+  "title": "Boot camp re-edit",
+  "note": "First minute of a documentary, re-cut.",
+  "link": "lost-things-sample/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 79.0,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "talking-head"
+  ]
+ },
+ {
+  "id": "seoul-reels",
+  "kind": "p",
+  "src": "seoul-reels/",
+  "title": "Seoul food reels",
+  "note": "A cut plan you can scrub, plus vertical edits.",
+  "link": "seoul-reels/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "shorts",
+   "ads"
+  ]
+ },
+ {
+  "id": "video-samples-saas-explainers-cashlane-mp4",
+  "kind": "v",
+  "src": "video-samples/saas-explainers/cashlane.mp4",
+  "title": "Cashlane",
+  "note": "Invoicing app launch: one switch clears the overdue table.",
+  "link": "video-samples/saas-explainers/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.0,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "motion",
+   "apps"
+  ]
+ },
+ {
+  "id": "video-samples-saas-explainers-spool-mp4",
+  "kind": "v",
+  "src": "video-samples/saas-explainers/spool.mp4",
+  "title": "Spool",
+  "note": "An AI that waits on hold for you.",
+  "link": "video-samples/saas-explainers/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 20.1,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "motion"
+  ]
+ },
+ {
+  "id": "video-samples-saas-explainers-lionbox-mp4",
+  "kind": "v",
+  "src": "video-samples/saas-explainers/lionbox.mp4",
+  "title": "Lionbox",
+  "note": "UI launch film.",
+  "link": "video-samples/saas-explainers/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 20.1,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "motion"
+  ]
+ },
+ {
+  "id": "video-samples-saas-explainers-robot-boss-mp4",
+  "kind": "v",
+  "src": "video-samples/saas-explainers/robot-boss.mp4",
+  "title": "Robot boss",
+  "note": "Character-led product explainer.",
+  "link": "video-samples/saas-explainers/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 10.041667,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "animation"
+  ]
+ },
+ {
+  "id": "tosco042-samples-ledgerly-mp4",
+  "kind": "v",
+  "src": "tosco042/samples/ledgerly.mp4",
+  "title": "Ledgerly",
+  "note": "Chasing invoices is a second job: kinetic UI.",
+  "link": null,
+  "w": 1920,
+  "h": 1080,
+  "dur": 14.8,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "motion"
+  ]
+ },
+ {
+  "id": "video-samples-v-orka-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/orka-launch.mp4",
+  "title": "Orka",
+  "note": "Launch film.",
+  "link": "video-samples/orka/",
+  "w": 1080,
+  "h": 1350,
+  "dur": 18.0,
+  "vertical": true,
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "id": "video-samples-v-donemail-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/donemail-launch.mp4",
+  "title": "DoneMail",
+  "note": "Launch film.",
+  "link": "video-samples/donemail/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.0,
+  "vertical": true,
+  "tags": [
+   "saas",
+   "motion"
+  ]
+ },
+ {
+  "id": "video-samples-v-macless-walkthrough-mp4",
+  "kind": "v",
+  "src": "video-samples/v/macless-walkthrough.mp4",
+  "title": "Macless",
+  "note": "Product walkthrough.",
+  "link": "video-samples/macless/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 25.0,
+  "vertical": false,
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "id": "video-samples-v-walkthisplan-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/walkthisplan-launch.mp4",
+  "title": "WalkThisPlan",
+  "note": "Launch film.",
+  "link": "video-samples/walkthisplan/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 20.0,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "apps"
+  ]
+ },
+ {
+  "id": "video-samples-v-wisenest-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/wisenest-launch.mp4",
+  "title": "WiseNest",
+  "note": "Launch film.",
+  "link": "video-samples/wisenest/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 20.0,
+  "vertical": true,
+  "tags": [
+   "saas",
+   "apps"
+  ]
+ },
+ {
+  "id": "video-samples-v-akka-explainer-mp4",
+  "kind": "v",
+  "src": "video-samples/v/akka-explainer.mp4",
+  "title": "Akka",
+  "note": "Explainer.",
+  "link": "video-samples/akka/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 20.0,
+  "vertical": true,
+  "tags": [
+   "saas",
+   "motion"
+  ]
+ },
+ {
+  "id": "video-samples-v-ascripto-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/ascripto-launch.mp4",
+  "title": "Ascripto",
+  "note": "Launch film.",
+  "link": "video-samples/ascripto/",
+  "w": 1080,
+  "h": 1080,
+  "dur": 15.0,
+  "vertical": false,
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "id": "video-samples-v-dialvo-launch-film-mp4",
+  "kind": "v",
+  "src": "video-samples/v/dialvo-launch-film.mp4",
+  "title": "Dialvo",
+  "note": "Launch film.",
+  "link": "video-samples/dialvo/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.0,
+  "vertical": false,
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "id": "video-samples-v-groupfactor-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/groupfactor-launch.mp4",
+  "title": "GroupFactor",
+  "note": "Launch film.",
+  "link": "video-samples/groupfactor/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 18.0,
+  "vertical": false,
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "id": "video-samples-v-norimate-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/norimate-launch.mp4",
+  "title": "Norimate",
+  "note": "Launch film.",
+  "link": "video-samples/norimate/",
+  "w": 1080,
+  "h": 1080,
+  "dur": 18.0,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "animation",
+   "apps"
+  ]
+ },
+ {
+  "id": "video-samples-v-privatize-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/privatize-launch.mp4",
+  "title": "Privatize",
+  "note": "Launch film.",
+  "link": "video-samples/privatize/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.0,
+  "vertical": true,
+  "tags": [
+   "saas",
+   "apps"
+  ]
+ },
+ {
+  "id": "video-samples-v-vcxplore-launch-mp4",
+  "kind": "v",
+  "src": "video-samples/v/vcxplore-launch.mp4",
+  "title": "VCXplore",
+  "note": "Launch film.",
+  "link": "video-samples/vcxplore/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 18.0,
+  "vertical": false,
+  "tags": [
+   "saas"
+  ]
+ },
+ {
+  "id": "video-samples-heygen-dialogue-v-inperson-en-mp4",
+  "kind": "v",
+  "src": "video-samples/heygen-dialogue/v/inperson_en.mp4",
+  "title": "Sales-training dialogue",
+  "note": "Two-avatar HeyGen scene, EN and ES versions.",
+  "link": "video-samples/heygen-dialogue/",
+  "w": 1280,
+  "h": 720,
+  "dur": 33.787,
+  "vertical": false,
+  "tags": [
+   "ai-video",
+   "talking-head"
+  ]
+ },
+ {
+  "id": "sunshine-reset-sample",
+  "kind": "p",
+  "src": "sunshine-reset-sample/",
+  "title": "Sunshine Reset",
+  "note": "App launch sample.",
+  "link": "sunshine-reset-sample/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "apps",
+   "web"
+  ]
+ },
+ {
+  "id": "theory-app-sample",
+  "kind": "p",
+  "src": "theory-app-sample/",
+  "title": "Theory app",
+  "note": "The wrong answer is the lesson: app concept.",
+  "link": "theory-app-sample/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "apps",
+   "web"
+  ]
+ },
+ {
+  "id": "ink-tales-tees",
+  "kind": "p",
+  "src": "ink-tales-tees/",
+  "title": "Ink Tales Tees",
+  "note": "Japanese-ink tee pilots with a live colour and placement switcher.",
+  "link": "ink-tales-tees/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "brand",
+   "ecommerce"
+  ]
+ },
+ {
+  "id": "seva-darshan-concept",
+  "kind": "p",
+  "src": "seva-darshan-concept/",
+  "title": "Seva Darshan",
+  "note": "Donation and puja-booking flow that works.",
+  "link": "seva-darshan-concept/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-firsthold-walkthrough-mp4",
+  "kind": "v",
+  "src": "tosco042/firsthold/walkthrough.mp4",
+  "title": "FirstHold walkthrough",
+  "note": "Scroll-through of the redesigned home page.",
+  "link": "tosco042/firsthold/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 52.1,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-firsthold",
+  "kind": "p",
+  "src": "tosco042/firsthold/",
+  "title": "FirstHold",
+  "note": "Home page redesign concept.",
+  "link": "tosco042/firsthold/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-telltale",
+  "kind": "p",
+  "src": "tosco042/telltale/",
+  "title": "Telltale",
+  "note": "Hero concept and review.",
+  "link": "tosco042/telltale/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-nationalpak",
+  "kind": "p",
+  "src": "tosco042/nationalpak/",
+  "title": "NATPAK",
+  "note": "Packaging company homepage concept.",
+  "link": "tosco042/nationalpak/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-powerhouse",
+  "kind": "p",
+  "src": "tosco042/powerhouse/",
+  "title": "Powerhouse Casting",
+  "note": "Site concept for a Toronto casting agency.",
+  "link": "tosco042/powerhouse/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-adorncroft",
+  "kind": "p",
+  "src": "tosco042/adorncroft/",
+  "title": "Adorn Croft",
+  "note": "Shopify product page polish, before and after.",
+  "link": "tosco042/adorncroft/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "ecommerce",
+   "web"
+  ]
+ },
+ {
+  "id": "shopify-cro-demo",
+  "kind": "p",
+  "src": "shopify-cro-demo/",
+  "title": "Shopify CRO demo",
+  "note": "Conversion proposal.",
+  "link": "shopify-cro-demo/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "ecommerce"
+  ]
+ },
+ {
+  "id": "cleatwarehouse-concept",
+  "kind": "p",
+  "src": "cleatwarehouse-concept/",
+  "title": "Cleat Warehouse",
+  "note": "Redesign concept and growth proposal.",
+  "link": "cleatwarehouse-concept/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "ecommerce",
+   "web"
+  ]
+ },
+ {
+  "id": "cleatwarehouse-audit",
+  "kind": "p",
+  "src": "cleatwarehouse-audit/",
+  "title": "Cleat Warehouse audit",
+  "note": "Free site audit and growth plan.",
+  "link": "cleatwarehouse-audit/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "ecommerce"
+  ]
+ },
+ {
+  "id": "tosco042-ads-redesign",
+  "kind": "p",
+  "src": "tosco042/ads-redesign/",
+  "title": "Job board redesign",
+  "note": "Feed and job page, desktop and mobile.",
+  "link": "tosco042/ads-redesign/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-ads-seo",
+  "kind": "p",
+  "src": "tosco042/ads-seo/",
+  "title": "Technical SEO audit",
+  "note": "For a remote-jobs site.",
+  "link": "tosco042/ads-seo/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "ecommerce"
+  ]
+ },
+ {
+  "id": "tosco042-ads-qa",
+  "kind": "p",
+  "src": "tosco042/ads-qa/",
+  "title": "QA pass",
+  "note": "Bug hunt with screenshots.",
+  "link": "tosco042/ads-qa/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "ecommerce",
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-solidus",
+  "kind": "p",
+  "src": "tosco042/solidus/",
+  "title": "Usability session",
+  "note": "Recorded walkthrough of a public site.",
+  "link": "tosco042/solidus/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "ecommerce",
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-blockvora",
+  "kind": "p",
+  "src": "tosco042/blockvora/",
+  "title": "AssetEscrow",
+  "note": "Escrow and settlement web app draft.",
+  "link": "tosco042/blockvora/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-kajabi-firebase",
+  "kind": "p",
+  "src": "tosco042/kajabi-firebase/",
+  "title": "Kajabi to Firebase",
+  "note": "Integration blueprint.",
+  "link": "tosco042/kajabi-firebase/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-legibility",
+  "kind": "p",
+  "src": "tosco042/legibility/",
+  "title": "Legibility Project",
+  "note": "Editorial system draft.",
+  "link": "tosco042/legibility/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "brand"
+  ]
+ },
+ {
+  "id": "https-independent-shot-flow-pro-base44-app",
+  "kind": "p",
+  "src": "https://independent-shot-flow-pro.base44.app",
+  "title": "Shot Flow app",
+  "note": "Small working web app.",
+  "link": "https://independent-shot-flow-pro.base44.app",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "apps"
+  ]
+ },
+ {
+  "id": "https-fix-list-pulse-base44-app",
+  "kind": "p",
+  "src": "https://fix-list-pulse.base44.app",
+  "title": "Fix List Pulse",
+  "note": "Small working web app.",
+  "link": "https://fix-list-pulse.base44.app",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "apps"
+  ]
+ },
+ {
+  "id": "tosco-showreel-videos-maple-street-mp4",
+  "kind": "v",
+  "src": "tosco-showreel/videos/maple-street.mp4",
+  "title": "Maple Street",
+  "note": "Blender short film.",
+  "link": "tosco042/maple-street/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "animation",
+   "youtube"
+  ]
+ },
+ {
+  "id": "tosco042-cosine-c20-film-1080p-mp4",
+  "kind": "v",
+  "src": "tosco042/cosine-c20/film_1080p.mp4",
+  "title": "C-20 actuator film",
+  "note": "30-second concept film from public specs.",
+  "link": "tosco042/cosine-c20/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.016,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware",
+   "motion"
+  ]
+ },
+ {
+  "id": "pharma-vial-sample-img-turntable-mp4",
+  "kind": "v",
+  "src": "pharma-vial-sample/img/turntable.mp4",
+  "title": "Glass vial turntable",
+  "note": "Photoreal reusable product model, four colourways.",
+  "link": "pharma-vial-sample/",
+  "w": 720,
+  "h": 900,
+  "dur": 2.5,
+  "vertical": true,
+  "tags": [
+   "3d",
+   "ecommerce",
+   "brand"
+  ]
+ },
+ {
+  "id": "video-samples-v-akerf-exploded-16x9-mp4",
+  "kind": "v",
+  "src": "video-samples/v/akerf-exploded-16x9.mp4",
+  "title": "Akerf exploded view",
+  "note": "Product exploded view.",
+  "link": "video-samples/akerf/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware"
+  ]
+ },
+ {
+  "id": "video-samples-v-akerf-teaser-16x9-mp4",
+  "kind": "v",
+  "src": "video-samples/v/akerf-teaser-16x9.mp4",
+  "title": "Akerf teaser",
+  "note": "Product teaser.",
+  "link": "video-samples/akerf/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware",
+   "ads"
+  ]
+ },
+ {
+  "id": "video-samples-v-akerf-booth-loop-mp4",
+  "kind": "v",
+  "src": "video-samples/v/akerf-booth-loop.mp4",
+  "title": "Akerf booth loop",
+  "note": "Trade-show screen loop.",
+  "link": "video-samples/akerf/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 20.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware"
+  ]
+ },
+ {
+  "id": "video-samples-v-exotechhk-teaser-16x9-mp4",
+  "kind": "v",
+  "src": "video-samples/v/exotechhk-teaser-16x9.mp4",
+  "title": "ExoTechHK teaser",
+  "note": "Product teaser.",
+  "link": "video-samples/exotechhk/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware",
+   "ads"
+  ]
+ },
+ {
+  "id": "video-samples-v-exotechhk-booth-loop-mp4",
+  "kind": "v",
+  "src": "video-samples/v/exotechhk-booth-loop.mp4",
+  "title": "ExoTechHK booth loop",
+  "note": "Trade-show screen loop.",
+  "link": "video-samples/exotechhk/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 20.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware"
+  ]
+ },
+ {
+  "id": "tosco042-lake-at-dawn-layout3d-mp4",
+  "kind": "v",
+  "src": "tosco042/lake-at-dawn/layout3d.mp4",
+  "title": "Lake at Dawn: 3D layout",
+  "note": "Camera layout pass behind the finished shot.",
+  "link": "tosco042/lake-at-dawn/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 10.0,
+  "vertical": false,
+  "tags": [
+   "3d"
+  ]
+ },
+ {
+  "id": "vexora-logo",
+  "kind": "p",
+  "src": "vexora-logo/",
+  "title": "Vexora 3D logo",
+  "note": "Interactive 3D logo showcase.",
+  "link": "vexora-logo/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "brand",
+   "3d",
+   "web"
+  ]
+ },
+ {
+  "id": "agent-icons",
+  "kind": "p",
+  "src": "agent-icons/",
+  "title": "Agent icon set",
+  "note": "3D icon set.",
+  "link": "agent-icons/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "brand",
+   "3d",
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-blender-gallery",
+  "kind": "p",
+  "src": "tosco042/blender-gallery/",
+  "title": "Virtual gallery",
+  "note": "SketchUp to web 3D (.glb), walkable.",
+  "link": "tosco042/blender-gallery/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "web"
+  ]
+ },
+ {
+  "id": "https-contra-com-p-rbfwgqkp-modular-robot-arm-3-d-launch-fil",
+  "kind": "p",
+  "src": "https://contra.com/p/rbFWgqkP-modular-robot-arm-3-d-launch-film",
+  "title": "Modular robot arm",
+  "note": "3D launch film (on Contra).",
+  "link": "https://contra.com/p/rbFWgqkP-modular-robot-arm-3-d-launch-film",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware"
+  ]
+ },
+ {
+  "id": "the-bride-asked-for-me-film-mp4",
+  "kind": "v",
+  "src": "the-bride-asked-for-me/film.mp4",
+  "title": "The Bride Asked For Me",
+  "note": "6-minute AI drama, written and produced by me.",
+  "link": "the-bride-asked-for-me/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 363.2,
+  "vertical": true,
+  "tags": [
+   "ai-video",
+   "youtube"
+  ]
+ },
+ {
+  "id": "tosco-showreel-videos-boardroom-ai-drama-mp4",
+  "kind": "v",
+  "src": "tosco-showreel/videos/boardroom-ai-drama.mp4",
+  "title": "The Boardroom",
+  "note": "AI story ad.",
+  "link": "tosco-showreel/",
+  "w": 960,
+  "h": 720,
+  "dur": 26.033333,
+  "vertical": false,
+  "tags": [
+   "ai-video",
+   "ads"
+  ]
+ },
+ {
+  "id": "tosco042-samples-dawn-mp4",
+  "kind": "v",
+  "src": "tosco042/samples/dawn.mp4",
+  "title": "Dawn",
+  "note": "Ad for an alarm you can't snooze.",
+  "link": null,
+  "w": 1080,
+  "h": 1920,
+  "dur": 20.0,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "shorts",
+   "apps"
+  ]
+ },
+ {
+  "id": "tydal-sample-reel-v2-mp4",
+  "kind": "v",
+  "src": "tydal-sample/reel-v2.mp4",
+  "title": "TYDAL",
+  "note": "Product reel ad.",
+  "link": "tydal-sample/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.0,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "shorts"
+  ]
+ },
+ {
+  "id": "video-samples-v-onehot-ritual-ad-v3-mp4",
+  "kind": "v",
+  "src": "video-samples/v/onehot-ritual-ad-v3.mp4",
+  "title": "One Hot Yoga: ritual",
+  "note": "Studio ad.",
+  "link": "video-samples/one-hot-yoga/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 11.7,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "shorts"
+  ]
+ },
+ {
+  "id": "video-samples-v-onehot-offer-ad-mp4",
+  "kind": "v",
+  "src": "video-samples/v/onehot-offer-ad.mp4",
+  "title": "One Hot Yoga: offer",
+  "note": "Offer ad.",
+  "link": "video-samples/one-hot-yoga/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.0,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "shorts"
+  ]
+ },
+ {
+  "id": "video-samples-v-anderson-winter-ad-mp4",
+  "kind": "v",
+  "src": "video-samples/v/anderson-winter-ad.mp4",
+  "title": "Anderson Plumbing",
+  "note": "Local winter ad.",
+  "link": "video-samples/anderson/",
+  "w": 1080,
+  "h": 1080,
+  "dur": 15.0,
+  "vertical": false,
+  "tags": [
+   "ads",
+   "animation"
+  ]
+ },
+ {
+  "id": "video-samples-v-bellamere-venue-ad-mp4",
+  "kind": "v",
+  "src": "video-samples/v/bellamere-venue-ad.mp4",
+  "title": "Bellamere Winery",
+  "note": "Venue ad.",
+  "link": "video-samples/bellamere/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 20.0,
+  "vertical": true,
+  "tags": [
+   "ads"
+  ]
+ },
+ {
+  "id": "video-samples-v-rpc-brand-film-mp4",
+  "kind": "v",
+  "src": "video-samples/v/rpc-brand-film.mp4",
+  "title": "Richard Parsons Constructions",
+  "note": "Brand film.",
+  "link": "video-samples/richard-parsons/",
+  "w": 1080,
+  "h": 1350,
+  "dur": 20.0,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "brand"
+  ]
+ },
+ {
+  "id": "script-samples-drama",
+  "kind": "p",
+  "src": "script-samples/drama/",
+  "title": "AI drama scripts",
+  "note": "Two short dramas that sell.",
+  "link": "script-samples/drama/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "ai-video",
+   "youtube"
+  ]
+ },
+ {
+  "id": "script-samples-reels",
+  "kind": "p",
+  "src": "script-samples/reels/",
+  "title": "Reel scripts",
+  "note": "Three Reels written for a SaaS brand.",
+  "link": "script-samples/reels/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "shorts",
+   "saas"
+  ]
+ },
+ {
+  "id": "tosco042-jiro",
+  "kind": "p",
+  "src": "tosco042/jiro/",
+  "title": "Jiro brand kit",
+  "note": "Brand kit in use.",
+  "link": "tosco042/jiro/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "brand"
+  ]
+ },
+ {
+  "id": "tosco042-thehotls",
+  "kind": "p",
+  "src": "tosco042/thehotls/",
+  "title": "theHotls",
+  "note": "Brand update.",
+  "link": "tosco042/thehotls/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "brand",
+   "web"
+  ]
+ },
+ {
+  "id": "tosco042-being-well",
+  "kind": "p",
+  "src": "tosco042/being-well/",
+  "title": "Being Well thumbnails",
+  "note": "YouTube thumbnail ideas.",
+  "link": "tosco042/being-well/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "brand",
+   "youtube"
+  ]
+ },
+ {
+  "id": "tosco042-prospect",
+  "kind": "p",
+  "src": "tosco042/prospect/",
+  "title": "Prospect Concrete",
+  "note": "Social editorial sample.",
+  "link": "tosco042/prospect/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "brand",
+   "shorts"
+  ]
+ },
+ {
+  "id": "tosco042-silverthread",
+  "kind": "p",
+  "src": "tosco042/silverthread/",
+  "title": "Make My Mahj",
+  "note": "Social launch kit.",
+  "link": "tosco042/silverthread/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "brand",
+   "shorts"
+  ]
+ },
+ {
+  "id": "tosco042-fitness-lut",
+  "kind": "p",
+  "src": "tosco042/fitness-lut/",
+  "title": "Fitness Clean LUT",
+  "note": "Colour grade and Lightroom preset.",
+  "link": "tosco042/fitness-lut/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "brand"
+  ]
+ }
+]
