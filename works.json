@@ -290,7 +290,7 @@
   "kind": "y",
   "src": "zhe05wf_AjY",
   "title": "The perfect device? (live Short)",
-  "note": "On my channel @You_JustBuiltIt: 1.3K+ views in its first day.",
+  "note": "On my channel @You_JustBuiltIt: 1.5K views in its first four days.",
   "link": "https://youtube.com/shorts/zhe05wf_AjY",
   "w": 9,
   "h": 16,
@@ -315,6 +315,93 @@
   "tags": [
    "shorts",
    "youtube"
+  ]
+ },
+ {
+  "id": "new-shorts-v-skeleton-mp4",
+  "kind": "v",
+  "src": "new-shorts/v/skeleton.mp4",
+  "title": "Your skeleton just left without you",
+  "note": "Cartoon science Short for my own channel, not posted yet.",
+  "link": "new-shorts/",
+  "w": 720,
+  "h": 1280,
+  "dur": 32.333333,
+  "vertical": true,
+  "tags": [
+   "animation",
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "new-shorts-v-whale-mp4",
+  "kind": "v",
+  "src": "new-shorts/v/whale.mp4",
+  "title": "Swallowed by a whale",
+  "note": "Cartoon Short for my own channel, not posted yet.",
+  "link": "new-shorts/",
+  "w": 720,
+  "h": 1280,
+  "dur": 29.733333,
+  "vertical": true,
+  "tags": [
+   "animation",
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "new-shorts-v-black-hole-mp4",
+  "kind": "v",
+  "src": "new-shorts/v/black-hole.mp4",
+  "title": "Falling into a black hole",
+  "note": "Cartoon space Short, not posted yet.",
+  "link": "new-shorts/",
+  "w": 720,
+  "h": 1280,
+  "dur": 30.666667,
+  "vertical": true,
+  "tags": [
+   "animation",
+   "shorts",
+   "youtube"
+  ]
+ },
+ {
+  "id": "new-shorts-v-road-mp4",
+  "kind": "v",
+  "src": "new-shorts/v/road.mp4",
+  "title": "How to invent a road",
+  "note": "3D cutaway explainer, not posted yet.",
+  "link": "new-shorts/",
+  "w": 720,
+  "h": 1280,
+  "dur": 58.7,
+  "vertical": true,
+  "tags": [
+   "3d",
+   "shorts",
+   "youtube",
+   "animation"
+  ]
+ },
+ {
+  "id": "new-shorts-v-aqueduct-mp4",
+  "kind": "v",
+  "src": "new-shorts/v/aqueduct.mp4",
+  "title": "How to invent an aqueduct",
+  "note": "3D cutaway explainer, not posted yet.",
+  "link": "new-shorts/",
+  "w": 720,
+  "h": 1280,
+  "dur": 56.0,
+  "vertical": true,
+  "tags": [
+   "3d",
+   "shorts",
+   "youtube",
+   "animation"
   ]
  },
  {

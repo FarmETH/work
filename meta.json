@@ -128,6 +128,41 @@
 "h": 16,
 "ok": true
 },
+"new-shorts-v-skeleton-mp4": {
+"thumb": "thumbs/new-shorts-v-skeleton-mp4.jpg",
+"w": 720,
+"h": 1280,
+"dur": 32.333333,
+"ok": true
+},
+"new-shorts-v-whale-mp4": {
+"thumb": "thumbs/new-shorts-v-whale-mp4.jpg",
+"w": 720,
+"h": 1280,
+"dur": 29.733333,
+"ok": true
+},
+"new-shorts-v-black-hole-mp4": {
+"thumb": "thumbs/new-shorts-v-black-hole-mp4.jpg",
+"w": 720,
+"h": 1280,
+"dur": 30.666667,
+"ok": true
+},
+"new-shorts-v-road-mp4": {
+"thumb": "thumbs/new-shorts-v-road-mp4.jpg",
+"w": 720,
+"h": 1280,
+"dur": 58.7,
+"ok": true
+},
+"new-shorts-v-aqueduct-mp4": {
+"thumb": "thumbs/new-shorts-v-aqueduct-mp4.jpg",
+"w": 720,
+"h": 1280,
+"dur": 56.0,
+"ok": true
+},
 "farmeth-github-io-untold-in-60-baby-food-ransom-mp4": {
 "thumb": "thumbs/farmeth-github-io-untold-in-60-baby-food-ransom-mp4.jpg",
 "w": 1080,
