@@ -998,6 +998,173 @@
   ]
  },
  {
+  "id": "automakers",
+  "kind": "p",
+  "src": "automakers/",
+  "title": "Automakers",
+  "note": "Ten garage websites on one city map, each shop front built in 3D.",
+  "link": "automakers/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "3d",
+   "brand"
+  ]
+ },
+ {
+  "id": "automakers-my-auto",
+  "kind": "p",
+  "src": "automakers/my-auto/",
+  "title": "My Auto Inc.",
+  "note": "Drag a slider and a 3D tire wears down. Self-made sample.",
+  "link": "automakers/my-auto/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-marios-auto",
+  "kind": "p",
+  "src": "automakers/marios-auto/",
+  "title": "Mario’s Auto Repair",
+  "note": "A car turns see-through on the lift. Self-made sample.",
+  "link": "automakers/marios-auto/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-liams-auto-repair",
+  "kind": "p",
+  "src": "automakers/liams-auto-repair/",
+  "title": "Liam’s Auto Repair",
+  "note": "Scroll and drive in through the garage door. Self-made sample.",
+  "link": "automakers/liams-auto-repair/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-bargain-auto",
+  "kind": "p",
+  "src": "automakers/bargain-auto/",
+  "title": "Bargain Auto Center",
+  "note": "Pull out the dents, then change the paint. Self-made sample.",
+  "link": "automakers/bargain-auto/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-algburi-auto",
+  "kind": "p",
+  "src": "automakers/algburi-auto/",
+  "title": "Algburi Auto",
+  "note": "A muffler shop with its yellow muffler man. Self-made sample.",
+  "link": "automakers/algburi-auto/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-cusos-auto",
+  "kind": "p",
+  "src": "automakers/cusos-auto/",
+  "title": "Cuso’s Auto Repair",
+  "note": "Pick a dash light and see what to do next. Self-made sample.",
+  "link": "automakers/cusos-auto/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-dg-5th-street",
+  "kind": "p",
+  "src": "automakers/dg-5th-street/",
+  "title": "DG 5th Street Auto",
+  "note": "Turn the wheels and see bad alignment. Self-made sample.",
+  "link": "automakers/dg-5th-street/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-ants-auto-tow",
+  "kind": "p",
+  "src": "automakers/ants-auto-tow/",
+  "title": "Ant’s Auto Repair and Tow",
+  "note": "A tow truck pulls up at night. Self-made sample.",
+  "link": "automakers/ants-auto-tow/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-resurrected-auto",
+  "kind": "p",
+  "src": "automakers/resurrected-auto/",
+  "title": "Resurrected Auto Repair",
+  "note": "Bring a worn-out car back to life. Self-made sample.",
+  "link": "automakers/resurrected-auto/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
+  "id": "automakers-kx-auto",
+  "kind": "p",
+  "src": "automakers/kx-auto/",
+  "title": "KX Auto",
+  "note": "An inspection checklist in English and Chinese. Self-made sample.",
+  "link": "automakers/kx-auto/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ]
+ },
+ {
   "id": "ink-tales-tees",
   "kind": "p",
   "src": "ink-tales-tees/",

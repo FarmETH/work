@@ -736,5 +736,71 @@
 "w": 16,
 "h": 10,
 "ok": true
+},
+"automakers": {
+"thumb": "thumbs/automakers.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-my-auto": {
+"thumb": "thumbs/automakers-my-auto.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-marios-auto": {
+"thumb": "thumbs/automakers-marios-auto.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-liams-auto-repair": {
+"thumb": "thumbs/automakers-liams-auto-repair.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-bargain-auto": {
+"thumb": "thumbs/automakers-bargain-auto.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-algburi-auto": {
+"thumb": "thumbs/automakers-algburi-auto.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-cusos-auto": {
+"thumb": "thumbs/automakers-cusos-auto.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-dg-5th-street": {
+"thumb": "thumbs/automakers-dg-5th-street.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-ants-auto-tow": {
+"thumb": "thumbs/automakers-ants-auto-tow.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-resurrected-auto": {
+"thumb": "thumbs/automakers-resurrected-auto.jpg",
+"w": 16,
+"h": 10,
+"ok": true
+},
+"automakers-kx-auto": {
+"thumb": "thumbs/automakers-kx-auto.jpg",
+"w": 16,
+"h": 10,
+"ok": true
 }
 }
