@@ -1,4 +1,23 @@
 {
+"concepts-hotel-simulator-film-mp4": {
+"thumb": "thumbs/concepts-hotel-simulator-film-mp4.jpg",
+"w": 1920,
+"h": 1080,
+"dur": 12.4,
+"ok": true
+},
+"concepts-natural-oddity-film-mp4": {
+"thumb": "thumbs/concepts-natural-oddity-film-mp4.jpg",
+"w": 1080,
+"h": 1920,
+"dur": 11.6,
+"ok": true
+},
+"concepts-devrevenue-film-mp4": {
+"thumb": "thumbs/concepts-devrevenue-film-mp4.jpg",
+"ok": false,
+"err": "not live yet"
+},
 "concepts-floorball-league-film-mp4": {
 "thumb": "thumbs/concepts-floorball-league-film-mp4.jpg",
 "w": 1920,

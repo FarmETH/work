@@ -1,5 +1,41 @@
 [
  {
+  "id": "concepts-hotel-simulator-film-mp4",
+  "kind": "v",
+  "src": "concepts/hotel-simulator/film.mp4",
+  "title": "Hello, Hotelier",
+  "note": "A 12-second 3D trailer idea: one bare motel room fills up on the beat, then the whole motel lights up.",
+  "link": "concepts/hotel-simulator/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.4,
+  "vertical": false,
+  "tags": [
+   "trailers",
+   "3d",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-natural-oddity-film-mp4",
+  "kind": "v",
+  "src": "concepts/natural-oddity/film.mp4",
+  "title": "It's nuts!",
+  "note": "A 12-second vertical film for a chocolate launch: falling nuts turn into a smooth chocolate wave.",
+  "link": "concepts/natural-oddity/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 11.6,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "3d",
+   "shorts"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-floorball-league-film-mp4",
   "kind": "v",
   "src": "concepts/floorball-league/film.mp4",
