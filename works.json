@@ -126,6 +126,24 @@
   "new": true
  },
  {
+  "id": "concepts-tasvr-film-mp4",
+  "kind": "v",
+  "src": "concepts/tasvr/film.mp4",
+  "title": "Tasvr: one brief, three towns",
+  "note": "The same scooter rides through Mumbai, Mysuru and Kochi, and the town, the clothes and the script change around it. Vertical concept.",
+  "link": "concepts/tasvr/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 14.5,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "shorts",
+   "animation"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-pawpulse-film-mp4",
   "kind": "v",
   "src": "concepts/pawpulse/film.mp4",
@@ -169,6 +187,23 @@
   "w": 1920,
   "h": 1080,
   "dur": 15.4,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-chorus-review-film-mp4",
+  "kind": "v",
+  "src": "concepts/chorus-review/film.mp4",
+  "title": "Chorus Review: one change, one place",
+  "note": "Three columns of code fold into one change request, and it goes from needs review to approved. Concept film.",
+  "link": "concepts/chorus-review/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 14.733333,
   "vertical": false,
   "tags": [
    "saas",
@@ -280,6 +315,23 @@
   "tags": [
    "saas",
    "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-mktk-film-mp4",
+  "kind": "v",
+  "src": "concepts/mktk/film.mp4",
+  "title": "One post, three ways to be found",
+  "note": "A 15-second opening for a B2B YouTube video: a post goes out, comes back in search and lands in an AI answer. Concept for MKTK.",
+  "link": "concepts/mktk/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 15.0,
+  "vertical": false,
+  "tags": [
+   "motion",
+   "youtube"
   ],
   "new": true
  },

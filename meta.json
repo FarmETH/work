@@ -48,6 +48,13 @@
 "dur": 12.0,
 "ok": true
 },
+"concepts-tasvr-film-mp4": {
+"thumb": "thumbs/concepts-tasvr-film-mp4.jpg",
+"w": 1080,
+"h": 1920,
+"dur": 14.5,
+"ok": true
+},
 "concepts-pawpulse-film-mp4": {
 "thumb": "thumbs/concepts-pawpulse-film-mp4.jpg",
 "w": 1080,
@@ -67,6 +74,13 @@
 "w": 1920,
 "h": 1080,
 "dur": 15.4,
+"ok": true
+},
+"concepts-chorus-review-film-mp4": {
+"thumb": "thumbs/concepts-chorus-review-film-mp4.jpg",
+"w": 1920,
+"h": 1080,
+"dur": 14.733333,
 "ok": true
 },
 "concepts-mynd-film-mp4": {
@@ -106,6 +120,13 @@
 },
 "concepts-pair-with-me-film-mp4": {
 "thumb": "thumbs/concepts-pair-with-me-film-mp4.jpg",
+"w": 1920,
+"h": 1080,
+"dur": 15.0,
+"ok": true
+},
+"concepts-mktk-film-mp4": {
+"thumb": "thumbs/concepts-mktk-film-mp4.jpg",
 "w": 1920,
 "h": 1080,
 "dur": 15.0,
