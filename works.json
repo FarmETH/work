@@ -1,5 +1,23 @@
 [
  {
+  "id": "concepts-wakaeat-film-mp4",
+  "kind": "v",
+  "src": "concepts/wakaeat/film.mp4",
+  "title": "One dish, three sides",
+  "note": "A 14-second 3D film for a food delivery app: one plate of jollof rice is ordered on a phone, cooked, carried by a rider and opened at the door. Vertical concept.",
+  "link": "concepts/wakaeat/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 14.5,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "apps"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-marine-doggy-film-mp4",
   "kind": "v",
   "src": "concepts/marine-doggy/film.mp4",

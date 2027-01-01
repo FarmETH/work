@@ -4,6 +4,7 @@ Strongest first: this order is the order on every page. The first category is th
 Categories: shorts youtube talking-head ads trailers ai-video | motion animation lessons maps saas apps | 3d hardware | web ecommerce brand
 Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped with a warning."""
 SAMPLES = [
+("wakaeat", "film", "One dish, three sides", "A 14-second 3D film for a food delivery app: one plate of jollof rice is ordered on a phone, cooked, carried by a rider and opened at the door. Vertical concept.", "shorts ads apps"),
 ("marine-doggy", "film", "Three sizes for different strides", "A 13-second 3D booth film: a small dog walks in the water, then the tank grows for bigger dogs.", "3d hardware ads"),
 ("taperec", "film", "Eject. Pull. Swap.", "A 13-second vertical app film: a cassette is swapped, the REC key goes down and the reels turn.", "apps motion shorts"),
 ("hiss-cards", "film", "Let the cats out", "A 13-second 2D cartoon for a card game: one smug cat, one card, then chaos.", "animation ads shorts"),
