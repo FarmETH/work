@@ -4,6 +4,10 @@ Strongest first: this order is the order on every page. The first category is th
 Categories: shorts youtube talking-head ads trailers ai-video | motion animation lessons maps saas apps | 3d hardware | web ecommerce brand
 Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped with a warning."""
 SAMPLES = [
+ ("blender-product-clip","film","Headphones in metal, fabric and leather","A dial clicks on the beat, the parts burst open and close again, then one full turn. Modelled, animated and rendered in Blender. Self-made.","3d hardware motion"),
+ ("blender-character-shot","film","Nub and the present that knocks back","A small horned character reaches for a present, gets a fright and makes friends with it. One shot, animated in Blender. Self-made.","3d animation"),
+ ("ninth-legion","film","The Ninth Legion: camp","A Roman legion marches at night, makes camp, and one name is crossed off the list. 3D game trailer idea. Concept.","trailers 3d animation"),
+ ("football-academy","site","A football school on one page","The ball lands in the word, and a parent taps the child's age to see the branch, the days and the times. In Russian. Concept.","web motion"),
  ("catomino","film","Catomino: every cat has opinions","A picky cat refuses its place, finds a better one, and the last cat completes the grid. Drawn game trailer idea. Concept.","trailers animation motion"),
  ("plastic-game","film","Plastic: the toy tank fires","One still toy tank on a wooden bridge, then the bridge comes apart and a helicopter sweeps in. 3D game trailer idea. Concept.","trailers 3d animation"),
  ("zeropact","film","ZeroPact: from data to decisions","Loose data points become a shoe, and five labels land on one product card. Concept film.","saas 3d motion"),

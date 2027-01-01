@@ -1,5 +1,75 @@
 [
  {
+  "id": "concepts-blender-product-clip-film-mp4",
+  "kind": "v",
+  "src": "concepts/blender-product-clip/film.mp4",
+  "title": "Headphones in metal, fabric and leather",
+  "note": "A dial clicks on the beat, the parts burst open and close again, then one full turn. Modelled, animated and rendered in Blender. Self-made.",
+  "link": "concepts/blender-product-clip/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 11.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-blender-character-shot-film-mp4",
+  "kind": "v",
+  "src": "concepts/blender-character-shot/film.mp4",
+  "title": "Nub and the present that knocks back",
+  "note": "A small horned character reaches for a present, gets a fright and makes friends with it. One shot, animated in Blender. Self-made.",
+  "link": "concepts/blender-character-shot/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-ninth-legion-film-mp4",
+  "kind": "v",
+  "src": "concepts/ninth-legion/film.mp4",
+  "title": "The Ninth Legion: camp",
+  "note": "A Roman legion marches at night, makes camp, and one name is crossed off the list. 3D game trailer idea. Concept.",
+  "link": "concepts/ninth-legion/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.6,
+  "vertical": false,
+  "tags": [
+   "trailers",
+   "3d",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-football-academy",
+  "kind": "p",
+  "src": "concepts/football-academy/",
+  "title": "A football school on one page",
+  "note": "The ball lands in the word, and a parent taps the child's age to see the branch, the days and the times. In Russian. Concept.",
+  "link": "concepts/football-academy/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "motion"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-catomino-film-mp4",
   "kind": "v",
   "src": "concepts/catomino/film.mp4",
