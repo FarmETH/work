@@ -1,5 +1,23 @@
 [
  {
+  "id": "concepts-hostile-mars-film-mp4",
+  "kind": "v",
+  "src": "concepts/hostile-mars/film.mp4",
+  "title": "Hostile Mars: 19 January",
+  "note": "Attacking robots are crushed, rebuilt as a turret and turned on their own side. 13-second vertical launch-date teaser idea. Concept.",
+  "link": "concepts/hostile-mars/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 13.5,
+  "vertical": true,
+  "tags": [
+   "trailers",
+   "shorts",
+   "3d"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-solcor-cables-film-mp4",
   "kind": "v",
   "src": "concepts/solcor-cables/film.mp4",
