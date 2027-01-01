@@ -6,6 +6,7 @@ Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped 
 SAMPLES = [
  ("coprod","film","coprod: one bus, one robot","Loose cables pull into one line, four modules click on, and a robot gets up. Concept film.","hardware 3d motion"),
  ("circuit-ninja","film","CircuitNinja: from ZIP to board","A ZIP goes in, the layers are checked, the copper draws itself and the board ships. Concept film.","hardware 3d motion"),
+ ("sunfi","film","SunFi: every payment lifts the shop","A deposit lands on the noisy generator, the panels go up and six monthly blocks stack under a small shop. Vertical 3D explainer, made in Blender. Concept.","3d animation ads motion"),
  ("zyke-band","film","Zyke Band: the loud screen goes dark","A watch full of alerts switches off and becomes a plain band. Vertical concept.","shorts ads hardware"),
  ("oceanphos","film","Who was he? The 1971 hijacking","A report page, a timeline, a map and the buried money tell the D. B. Cooper case, each on the narrator's word. Self-made documentary sample.","youtube maps motion"),
  ("sallea","film","sallea: print, wrap, wash","A salt core is printed, wrapped in carbon fibre and dissolved, and a hollow part is left. Concept film.","3d hardware motion"),

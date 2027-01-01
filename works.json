@@ -36,6 +36,25 @@
   "new": true
  },
  {
+  "id": "concepts-sunfi-film-mp4",
+  "kind": "v",
+  "src": "concepts/sunfi/film.mp4",
+  "title": "SunFi: every payment lifts the shop",
+  "note": "A deposit lands on the noisy generator, the panels go up and six monthly blocks stack under a small shop. Vertical 3D explainer, made in Blender. Concept.",
+  "link": "concepts/sunfi/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.0,
+  "vertical": true,
+  "tags": [
+   "3d",
+   "animation",
+   "ads",
+   "motion"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-zyke-band-film-mp4",
   "kind": "v",
   "src": "concepts/zyke-band/film.mp4",
