@@ -425,6 +425,24 @@
   "new": true
  },
  {
+  "id": "concepts-casegrid-film-mp4",
+  "kind": "v",
+  "src": "concepts/casegrid/film.mp4",
+  "title": "CaseGrid: the answer and the process",
+  "note": "Every card swap has a cost, until the process score lands. Vertical concept.",
+  "link": "concepts/casegrid/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.0,
+  "vertical": true,
+  "tags": [
+   "apps",
+   "shorts",
+   "saas"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-free-spirit-film-mp4",
   "kind": "v",
   "src": "concepts/free-spirit/film.mp4",

@@ -169,8 +169,10 @@
 },
 "concepts-casegrid-film-mp4": {
 "thumb": "thumbs/concepts-casegrid-film-mp4.jpg",
-"ok": false,
-"err": "not live yet"
+"w": 1080,
+"h": 1920,
+"dur": 15.0,
+"ok": true
 },
 "concepts-free-spirit-film-mp4": {
 "thumb": "thumbs/concepts-free-spirit-film-mp4.jpg",
