@@ -36,6 +36,40 @@
   "new": true
  },
  {
+  "id": "concepts-promorte-prop-film-mp4",
+  "kind": "v",
+  "src": "concepts/promorte-prop/film.mp4",
+  "title": "Warden's Bell: from card to game prop",
+  "note": "A bell shrine stands up out of a playing card, then shows its clay, wireframe and small sizes. Made in Blender, with the model to turn on the page. Concept.",
+  "link": "concepts/promorte-prop/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.0,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-helpage-sample-film-mp4",
+  "kind": "v",
+  "src": "concepts/helpage-sample/film.mp4",
+  "title": "She brings her own chair",
+  "note": "Cut-paper film about older people and who gets to decide before the next disaster. 15 seconds. Concept.",
+  "link": "concepts/helpage-sample/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 15.0,
+  "vertical": false,
+  "tags": [
+   "animation",
+   "motion"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-outlands-film-mp4",
   "kind": "v",
   "src": "concepts/outlands/film.mp4",
