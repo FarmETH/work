@@ -66,6 +66,7 @@ h1 em{color:var(--acc)}
 .ftext h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(32px,4vw,52px);margin:6px 0 8px;line-height:1.02}
 .ftext p{color:#cfd3da;margin:0;font-size:18px}
 .grid{columns:3 290px;column-gap:16px;padding:4px 0 10px}
+.grid.js{columns:auto;display:flex;gap:16px;align-items:flex-start}.grid.js>div{flex:1 1 0;min-width:0}
 .card{break-inside:avoid;margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .2s}
 .card:hover{border-color:#4a525d}
 .shot{position:relative;display:block;width:100%;border:0;padding:0;margin:0;background:#000;cursor:pointer;overflow:hidden;color:#fff;font:inherit}
@@ -112,8 +113,8 @@ footer{border-top:1px solid var(--line);padding:22px 20px 44px;color:var(--mute)
  .col{padding-left:22px}.map{padding:22px 14px 26px}
  .feat{grid-template-columns:1fr;gap:14px}.feat .ftext{order:-1}
  .steps,.ovs{grid-template-columns:1fr}.steps li:after{display:none}
- .cta{grid-template-columns:1fr;padding:26px 20px}
- .grid{columns:2 150px;column-gap:10px}.card{margin-bottom:10px;border-radius:12px}.meta{padding:9px 10px 11px}.meta h3{font-size:14.5px}.meta p{font-size:12.5px}
+ .cta{grid-template-columns:minmax(0,1fr);padding:26px 20px}
+ .grid{columns:2 150px;column-gap:10px}.grid.js{columns:auto;gap:10px}.card{margin-bottom:10px;border-radius:12px}.meta{padding:9px 10px 11px}.meta h3{font-size:14.5px}.meta p{font-size:12.5px}
  .also a{font-size:11px;padding:2px 7px}.play{width:46px;height:46px;margin:-23px 0 0 -23px}
  .hero{padding:32px 0 10px}.crumb{gap:22px;font-size:12px}.scale b{font-size:30px}.scale div{min-width:0;flex:1 1 40%}
 }

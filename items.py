@@ -135,3 +135,6 @@ CATS = [
   ("p","tosco042/fitness-lut/","Fitness Clean LUT","Colour grade and Lightroom preset.","tosco042/fitness-lut/"),
  ]),
 ]
+# new samples live in samples.py (one line each) and go in front of everything else
+from samples import as_items
+CATS.insert(0,("concepts","New samples","Self-made samples and concepts.",as_items()))

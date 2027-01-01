@@ -1,7 +1,11 @@
 import json, re, os, sys, html
 sys.path.insert(0, '.')
 from items import CATS as OLD
-from tags import CATS, BRANCHES, TAGS
+from tags import CATS, BRANCHES, TAGS, ADDR, UNION
+
+# local clone of the main page repo (FarmETH/FarmETH.github.io); the short addresses are written there
+SITE = os.environ.get('SITE', os.path.expanduser('~/Movies/BuiltImpossible/FarmETH.github.io'))
+ALL = {**CATS, **{c: u[:4] for c, u in UNION.items()}}
 
 U = 'https://farmeth.github.io/'
 BASE = U + 'work/'
@@ -23,28 +27,34 @@ for c in OLD:
     for k, src, t, d, link in c[3]:
         if src in seen: continue
         seen.add(src)
-        m = meta[slug(src)]
+        m = meta.get(slug(src), {})
+        if not m.get('ok'): print('SKIPPED (not live yet, or no thumbnail):', src); continue
         w, h = m.get('w', 16), m.get('h', 10)
         WORKS.append(dict(id=slug(src), kind=k, src=src, title=t, note=d, link=link,
                           w=w, h=h, dur=m.get('dur', 0), vertical=h > w,
-                          tags=TAGS[src].split()))
+                          tags=TAGS[src].split(), new=src.startswith('concepts/')))
 json.dump(WORKS, open('works.json', 'w'), indent=1, ensure_ascii=False)
 ORDER = {'y': 0, 'v': 1, 'p': 2}
 
 
-def in_cat(cid):
+def in_cat(cid):  # new samples first (in the order of samples.py), then pieces where this is the main category
+    if cid in UNION:
+        ids = UNION[cid][4]
+        ws = [w for w in WORKS if w['kind'] == 'v' and set(ids) & set(w['tags'])]
+        return sorted(ws, key=lambda w: (not w['new'], min(w['tags'].index(c) for c in ids if c in w['tags']) > 0))
     ws = [w for w in WORKS if cid in w['tags']]
-    if cid in ('shorts', 'youtube'):
-        return sorted(ws, key=lambda w: (ORDER[w['kind']], w['tags'].index(cid) > 0))
-    return sorted(ws, key=lambda w: (w['kind'] == 'p', w['tags'].index(cid) > 0))
+    if cid in ('shorts', 'youtube', 'web'):
+        return sorted(ws, key=lambda w: (not w['new'], ORDER[w['kind']], w['tags'].index(cid) > 0))
+    return sorted(ws, key=lambda w: (w['kind'] == 'p', not w['new'], w['tags'].index(cid) > 0))
 
 
 FEAT = {'shorts': 'vexora-one-way-doors/vexora_one_way_doors.mp4', 'youtube': 'tosco-showreel/videos/why-musk-spacex-shares.mp4',
-        'talking-head': 'tosco042/founder-shorts/3-40000-messages.mp4', 'ads': 'video-samples/v/onehot-ritual-ad-v3.mp4',
-        'ai-video': 'the-bride-asked-for-me/film.mp4', 'motion': 'tosco042/lake-at-dawn/final.mp4',
+        'talking-head': 'tosco042/founder-shorts/3-40000-messages.mp4', 'ads': 'concepts/zyke-band/film.mp4',
+        'ai-video': 'the-bride-asked-for-me/film.mp4', 'motion': 'concepts/parga-japon/film.mp4',
         'animation': 'tosco-showreel/videos/lumi-the-last-letter.mp4', 'saas': 'video-samples/saas-explainers/cashlane.mp4',
         'apps': 'tosco042/qisma/v2_s2_en_916.mp4', '3d': 'tosco-showreel/videos/maple-street.mp4',
-        'hardware': 'tosco042/cosine-c20/film_1080p.mp4', 'web': 'tosco042/firsthold/walkthrough.mp4',
+        'hardware': 'concepts/coprod/film.mp4', 'web': 'concepts/sfs/', 'trailers': 'concepts/polden-trailer/film.mp4',
+        'lessons': 'concepts/mynd/film.mp4', 'maps': 'concepts/parga-japon/film.mp4', 'product-films': 'concepts/circuit-ninja/film.mp4',
         'ecommerce': 'pharma-vial-sample/img/turntable.mp4', 'brand': 'vexora-logo/media/Vexora_logo_rotating.mp4'}
 
 
@@ -71,20 +81,22 @@ CSS = open('style.css').read()
 JS = open('app.js').read()
 FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">'
 HONEST = ('<p class="honest"><b>Honest label.</b> Everything here is self-made: spec samples, concepts and practice re-cuts, '
-          'unless a card says it is live on my own channel. A brand name shows who a sample was made for, not a paying client.</p>')
+          'unless a card says it is live on my own channel. A brand name only shows who a sample was made for.</p>')
 PLAY = '<span class="play" aria-hidden="true"><svg width="18" height="20" viewBox="0 0 18 20"><path d="M0 0l18 10L0 20z" fill="#111"/></svg></span>'
 
 SHORT = {'shorts': 'Shorts & Reels', 'youtube': 'YouTube', 'talking-head': 'Talking-head', 'ads': 'Ads', 'ai-video': 'AI video',
          'motion': 'Motion graphics', 'animation': '2D animation', 'saas': 'SaaS films', 'apps': 'App teasers',
-         '3d': '3D & Blender', 'hardware': 'Hardware', 'web': 'Websites', 'ecommerce': 'Shopify & SEO', 'brand': 'Brand & icons'}
+         '3d': '3D & Blender', 'hardware': 'Hardware', 'trailers': 'Trailers', 'lessons': 'Lessons', 'maps': 'Maps & travel',
+         'product-films': 'Product films', 'web': 'Websites', 'ecommerce': 'Shopify & SEO', 'brand': 'Brand & icons'}
 def short(cid): return SHORT[cid]
+def to(up, cid): return f'/{ADDR[cid]}/' if up == '/work/' or cid in UNION else f'{up}{cid}/'  # short pages link to short pages
 
 
-def head(title, desc, og, path, up):
+def head(title, desc, og, path, up, base=BASE, extra=''):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{BASE}{og}"><meta property="og:url" content="{BASE}{path}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{BASE}{og}"><meta property="og:url" content="{base}{path}">{extra}<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ffb84a'/%3E%3C/svg%3E">
 {FONT}<style>{CSS}</style></head><body>'''
 
@@ -95,7 +107,7 @@ def topbar(cur, up):
         chips += f'<span class="navb">{e(b)}</span>'
         for cid, c in CATS.items():
             if c[1] == b:
-                chips += f'<a href="{up}{cid}/"{" class=on aria-current=page" if cid == cur else ""}>{e(short(cid))}</a>'
+                chips += f'<a href="{to(up, cid)}"{" class=on aria-current=page" if cid == cur else ""}>{e(short(cid))}</a>'
     return f'<header class="top"><div class="wrap bar"><a class="logo" href="{up}">Tosco<i>.</i></a><nav aria-label="Categories">{chips}</nav></div></header>'
 
 
@@ -131,7 +143,7 @@ def card(w, up, cur):
         shot = f'<a class="shot" style="{ar}" href="{url(w["link"])}" target="_blank" rel="noopener" aria-label="Open {e(t)}">{img}<span class="tag">Page ↗</span></a>'
         more = f'<a class="go" href="{url(w["link"])}" target="_blank" rel="noopener">Open the page ↗</a>'
     also = [x for x in w['tags'] if x != cur]
-    chips = ''.join(f'<a href="{up}{x}/">{e(short(x))}</a>' for x in also)
+    chips = ''.join(f'<a href="{to(up, x)}">{e(short(x))}</a>' for x in also)
     alsohtml = f'<div class="also"><span>Also in</span>{chips}</div>' if also else ''
     return f'<article class="card reveal">{shot}<div class="meta"><h3>{e(t)}</h3><p>{e(w["note"])}</p>{more}{alsohtml}</div></article>'
 
@@ -148,37 +160,53 @@ def scale_strip(s):
 
 
 # ---------- category pages ----------
-for cid, (title, branch, job, lede) in CATS.items():
-    up = '../'
+def page(cid, up, path, base=BASE, extra=''):
+    title, branch, job, lede = ALL[cid]
     ws = in_cat(cid)
     s = stats(ws)
-    sibs = [x for x, c in CATS.items() if c[1] == branch]
+    sibs = ([cid] if cid in UNION else []) + [x for x, c in CATS.items() if c[1] == branch]
     crumb = (f'<div class="crumb" data-map><a class="node root" href="{up}">Tosco</a>'
              f'<span class="node br">{e(branch)}</span><div class="sibs">'
-             + ''.join(f'<a class="node leaf{" on" if x == cid else ""}" href="{up}{x}/">{e(short(x))} <small>{len(in_cat(x))}</small></a>' for x in sibs)
+             + ''.join(f'<a class="node leaf{" on" if x == cid else ""}" href="{to(up, x)}">{e(short(x))} <small>{len(in_cat(x))}</small></a>' for x in sibs)
              + '</div><svg class="wires" aria-hidden="true"></svg></div>')
     feat = next((w for w in ws if w['src'] == FEAT.get(cid)), None) or next((w for w in ws if w['kind'] == 'v'), None)
     featured = ''
     if feat:
         featured = (f'<section class="feat reveal"><div class="fshot">{card(feat, up, cid)}</div>'
                     f'<div class="ftext"><span class="kicker">Start with this one</span><h2>{e(feat["title"])}</h2><p>{e(feat["note"])}</p>'
-                    f'{note("tap-to-play", up, "Tap any piece to play it")}</div></section>')
+                    f'{note("tap-to-play", up, "Tap any piece to play it") if feat["kind"] == "v" else ""}</div></section>')
     rest = [w for w in ws if w is not feat]
     steps = ('<ol class="steps reveal">'
              '<li><b>1</b><span>You send the brief, the footage or a link.</span></li>'
              '<li><b>2</b><span>I make a rough version for free, so you see it before you pay.</span></li>'
              '<li><b>3</b><span>I finish it properly within 24 hours, with free revisions. You pay only if you like it.</span></li></ol>')
     og = f'og/{cid}.jpg'
-    h = head(f'{title} · work by Tosco', f'{s["n"]} pieces. {lede}', og, cid + '/', up) + topbar(cid, up)
+    h = head(f'{title} · work by Tosco', f'{s["n"]} pieces. {lede}', og, path, up, base, extra) + topbar(cid, up)
     h += (f'<main class="wrap"><section class="hero cat">{crumb}<span class="kicker">{e(branch)} · for {e(job)}</span>'
           f'<h1>{e(title)}</h1><p class="lede">{e(lede)}</p>{scale_strip(s)}{HONEST}</section>'
           f'{featured}<h2 class="sec reveal">All {s["n"]} pieces</h2><section class="grid">'
           + ''.join(card(w, up, cid) for w in rest) +
           f'</section><h2 class="sec reveal">How it works</h2>{steps}{cta(up)}</main>{foot(up)}{LB}<script>{JS}</script></body></html>')
-    os.makedirs(cid, exist_ok=True)
-    open(f'{cid}/index.html', 'w').write(h)
+    return h
+
+
+def put(folder, h):
+    os.makedirs(folder, exist_ok=True)
+    open(f'{folder}/index.html', 'w').write(h)
+
+
+MARK = '<meta name="generator" content="FarmETH/work build.py">'
+for cid in CATS: put(cid, page(cid, '../', cid + '/'))
+if os.path.isdir(SITE + '/.git'):  # the same lists at farmeth.github.io/<address>/
+    for cid, addr in ADDR.items():
+        f = f'{SITE}/{addr}/index.html'
+        if os.path.exists(f) and MARK not in open(f).read(): sys.exit(f'{f} was not made by this script, not touching it')
+        put(f'{SITE}/{addr}', page(cid, '/work/', addr + '/', U, MARK + '<meta name="robots" content="noindex">'))
+    print('short addresses:', ' '.join(f'/{x}/' for x in ADDR.values()))
+else: print('NO SHORT ADDRESSES WRITTEN: clone FarmETH/FarmETH.github.io and run with SITE=<folder>')
 
 # ---------- hub ----------
+WORD = {14: 'fourteen', 15: 'fifteen', 16: 'sixteen', 17: 'seventeen', 18: 'eighteen', 19: 'nineteen', 20: 'twenty'}.get(len(CATS), str(len(CATS)))
 up = './'
 S = stats(WORKS)
 USED = set()
@@ -203,9 +231,9 @@ overlap = ''.join(
     f'<div class="ov reveal"><div class="ovimg"><img src="thumbs/{w["id"]}.jpg" alt="" loading="lazy"></div><div><h3>{e(w["title"])}</h3>'
     f'<p>One piece, {len(w["tags"])} uses:</p><div class="also">' + ''.join(f'<a href="{t}/">{e(short(t))}</a>' for t in w['tags']) + '</div></div></div>'
     for w in multi)
-h = head('Work by Tosco: the map', f'{S["n"]} pieces in 14 categories: Shorts, YouTube, motion, animation, SaaS films, 3D, ads, AI video, websites, Shopify and brand.', 'og/index.jpg', '', up) + topbar('', up)
+h = head('Work by Tosco: the map', f'{S["n"]} pieces in {len(CATS)} categories: Shorts, YouTube, motion, animation, SaaS films, 3D, ads, AI video, websites, Shopify and brand.', 'og/index.jpg', '', up) + topbar('', up)
 h += (f'<main class="wrap"><section class="hero hub"><span class="kicker">Motion designer · video editor · web builder</span>'
-      f'<h1>One person,<br><em>fourteen</em> kinds of work.</h1>'
+      f'<h1>One person,<br><em>{WORD}</em> kinds of work.</h1>'
       f'<p class="lede">Each branch below is one craft. Each leaf is one kind of job, with its own link you can open on its own. Find yours, open it, and press play.</p>'
       f'{scale_strip(S)}{note("counted", up, "Every number here is counted, not guessed")}{HONEST}</section>'
       f'<section class="map reveal" data-map aria-label="Map of the work">{note("pick-your-job", up, "Pick the branch that matches your job", "maphand")}'
@@ -217,7 +245,7 @@ open('index.html', 'w').write(h)
 
 # ---------- og image sources ----------
 os.makedirs('og', exist_ok=True)
-for cid, c in list(CATS.items()) + [('index', ('Work by Tosco: the map', '', '', ''))]:
+for cid, c in list(ALL.items()) + [('index', ('Work by Tosco: the map', '', '', ''))]:
     ws = in_cat(cid) if cid != 'index' else WORKS
     vids = [w for w in ws if w['kind'] != 'p']
     vert = sum(w['vertical'] for w in vids) > len(vids) / 2

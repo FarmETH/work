@@ -1,5 +1,702 @@
 [
  {
+  "id": "concepts-coprod-film-mp4",
+  "kind": "v",
+  "src": "concepts/coprod/film.mp4",
+  "title": "coprod: one bus, one robot",
+  "note": "Loose cables pull into one line, four modules click on, and a robot gets up. Concept film.",
+  "link": "concepts/coprod/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.2,
+  "vertical": false,
+  "tags": [
+   "hardware",
+   "3d",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-circuit-ninja-film-mp4",
+  "kind": "v",
+  "src": "concepts/circuit-ninja/film.mp4",
+  "title": "CircuitNinja: from ZIP to board",
+  "note": "A ZIP goes in, the layers are checked, the copper draws itself and the board ships. Concept film.",
+  "link": "concepts/circuit-ninja/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.0,
+  "vertical": false,
+  "tags": [
+   "hardware",
+   "3d",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-zyke-band-film-mp4",
+  "kind": "v",
+  "src": "concepts/zyke-band/film.mp4",
+  "title": "Zyke Band: the loud screen goes dark",
+  "note": "A watch full of alerts switches off and becomes a plain band. Vertical concept.",
+  "link": "concepts/zyke-band/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 11.5,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "hardware"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-sallea-film-mp4",
+  "kind": "v",
+  "src": "concepts/sallea/film.mp4",
+  "title": "sallea: print, wrap, wash",
+  "note": "A salt core is printed, wrapped in carbon fibre and dissolved, and a hollow part is left. Concept film.",
+  "link": "concepts/sallea/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.6,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-polden-trailer-film-mp4",
+  "kind": "v",
+  "src": "concepts/polden-trailer/film.mp4",
+  "title": "Before the Tide: game trailer",
+  "note": "Gameplay trailer for my own small prototype: ring five bells before the wave comes back. In Russian, and the game is playable on its page.",
+  "link": "concepts/polden-trailer/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 25.5,
+  "vertical": false,
+  "tags": [
+   "trailers",
+   "3d",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-parga-japon-film-mp4",
+  "kind": "v",
+  "src": "concepts/parga-japon/film.mp4",
+  "title": "Spain to Japan, stop by stop",
+  "note": "A paper map, a flight to Tokyo and a train to Kyoto, Osaka and Hiroshima. Self-made sample, in Spanish.",
+  "link": "concepts/parga-japon/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 13.8,
+  "vertical": false,
+  "tags": [
+   "maps",
+   "motion",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-kosmo-film-mp4",
+  "kind": "v",
+  "src": "concepts/kosmo/film.mp4",
+  "title": "The building that washes itself",
+  "note": "Words fill the windows and a wave takes them away, then the same move in three vertical formats. Self-made sample, in French.",
+  "link": "concepts/kosmo/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.0,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-pawpulse-film-mp4",
+  "kind": "v",
+  "src": "concepts/pawpulse/film.mp4",
+  "title": "PawPulse: same number, different dog",
+  "note": "Two dogs, both at 104 bpm, and two different meanings. Vertical concept.",
+  "link": "concepts/pawpulse/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.7,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "hardware"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-dlabs-film-mp4",
+  "kind": "v",
+  "src": "concepts/dlabs/film.mp4",
+  "title": "Cut to the drum",
+  "note": "A stage-screen loop where every cut lands on a drum hit, then the drop opens the stage. Self-made sample, contains flashes.",
+  "link": "concepts/dlabs/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 14.333333,
+  "vertical": false,
+  "tags": [
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-infinity-film-mp4",
+  "kind": "v",
+  "src": "concepts/infinity/film.mp4",
+  "title": "Infinity: one payment, two routes",
+  "note": "A dollar coin loses a piece at every bank, then takes a shorter route and keeps nearly all of it. Concept film.",
+  "link": "concepts/infinity/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 15.4,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-mynd-film-mp4",
+  "kind": "v",
+  "src": "concepts/mynd/film.mp4",
+  "title": "How a cycloidal gear works",
+  "note": "A fast motor that cannot lift a weight, and the gear that fixes it, drawn from the real formula. Self-made mini lesson.",
+  "link": "concepts/mynd/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 15.6,
+  "vertical": false,
+  "tags": [
+   "lessons",
+   "animation",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-doorbotics-film-mp4",
+  "kind": "v",
+  "src": "concepts/doorbotics/film.mp4",
+  "title": "Theodoor: hands full? Press.",
+  "note": "Full hands, a closed door, one button, and it opens. Vertical concept.",
+  "link": "concepts/doorbotics/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 10.7,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "hardware"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-gripskin-film-mp4",
+  "kind": "v",
+  "src": "concepts/gripskin/film.mp4",
+  "title": "GripSkin: zip it on, zip it off",
+  "note": "A sleeve slides over a golf grip, zips shut and comes off again on the same club. Vertical concept.",
+  "link": "concepts/gripskin/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 13.833333,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "3d"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-caddi-signature-film-mp4",
+  "kind": "v",
+  "src": "concepts/caddi-signature/film.mp4",
+  "title": "Caddi Signature: the colour is the wood",
+  "note": "Pieces of wood close into a divot tool, a trophy stacks up, and both end on the green. Vertical concept.",
+  "link": "concepts/caddi-signature/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 13.7,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "3d"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-mymobivault-film-mp4",
+  "kind": "v",
+  "src": "concepts/mymobivault/film.mp4",
+  "title": "myMobiVault: who approved it?",
+  "note": "An AI agent asks for a payment, a person presses the button on the phone case, and the proof is tied to that one request. Concept film.",
+  "link": "concepts/mymobivault/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 13.0,
+  "vertical": false,
+  "tags": [
+   "hardware",
+   "saas",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-pair-with-me-film-mp4",
+  "kind": "v",
+  "src": "concepts/pair-with-me/film.mp4",
+  "title": "Pair With Me: two editors, one file",
+  "note": "Two people write in one file from two different code editors. Concept film.",
+  "link": "concepts/pair-with-me/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 15.0,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-duo-fold-film-mp4",
+  "kind": "v",
+  "src": "concepts/duo-fold/film.mp4",
+  "title": "Duo Fold: it unfolds",
+  "note": "A folding keyboard snaps onto a phone, opens and types, then shows the pre-order goal. Vertical concept.",
+  "link": "concepts/duo-fold/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 11.9,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "hardware"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-heartelligence-film-mp4",
+  "kind": "v",
+  "src": "concepts/heartelligence/film.mp4",
+  "title": "Heartelligence: a walk, a nap, a wait",
+  "note": "A small heart monitor goes into a dog's garment, and the phone shows a reading for each moment. Vertical concept.",
+  "link": "concepts/heartelligence/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 14.1,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "hardware"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-doughspy-film-mp4",
+  "kind": "v",
+  "src": "concepts/doughspy/film.mp4",
+  "title": "DoughSPY: one night of rising",
+  "note": "The dough doubles overnight while you sleep, and the phone says when it is ready. Vertical concept.",
+  "link": "concepts/doughspy/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.4,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "hardware"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-motionvox-film-mp4",
+  "kind": "v",
+  "src": "concepts/motionvox/film.mp4",
+  "title": "MotionVox: one line, five languages",
+  "note": "One mouth says one line in five languages, and the letters of each move in their own way. Concept film.",
+  "link": "concepts/motionvox/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.6,
+  "vertical": false,
+  "tags": [
+   "motion",
+   "saas"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-vilu-film-mp4",
+  "kind": "v",
+  "src": "concepts/vilu/film.mp4",
+  "title": "Vilu: the Tokyo biscuit packet",
+  "note": "A Japanese label, one photo, the words in English and a clear answer. Vertical concept.",
+  "link": "concepts/vilu/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.2,
+  "vertical": true,
+  "tags": [
+   "apps",
+   "shorts",
+   "ads"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-free-spirit-film-mp4",
+  "kind": "v",
+  "src": "concepts/free-spirit/film.mp4",
+  "title": "31 drinks, counted in 10 seconds",
+  "note": "Cans drop in one by one while the day counter runs to 31. Vertical concept for Free Spirit Drink Co.",
+  "link": "concepts/free-spirit/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 10.0,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "shorts",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-plugkit-film-mp4",
+  "kind": "v",
+  "src": "concepts/plugkit/film.mp4",
+  "title": "PlugKit: one sentence, first post",
+  "note": "One typed sentence, the ticks land one by one, and the post is scheduled. Vertical concept.",
+  "link": "concepts/plugkit/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 10.0,
+  "vertical": true,
+  "tags": [
+   "saas",
+   "shorts",
+   "ads"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-beekon-film-mp4",
+  "kind": "v",
+  "src": "concepts/beekon/film.mp4",
+  "title": "BEEKON: the safe word",
+  "note": "The phone is out of reach, so one normal sentence carries the safe word. Vertical concept.",
+  "link": "concepts/beekon/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.0,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "ads",
+   "hardware"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-couples-therapy-film-mp4",
+  "kind": "v",
+  "src": "concepts/couples-therapy/film.mp4",
+  "title": "Couples Therapy: one round",
+  "note": "A card turns over, both partners write, the answers match and a point is scored. Vertical concept.",
+  "link": "concepts/couples-therapy/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 11.2,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "shorts",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-eleven-after-nine-film-mp4",
+  "kind": "v",
+  "src": "concepts/eleven-after-nine/film.mp4",
+  "title": "A $9,000 Cayenne to the Arctic",
+  "note": "Vertical trailer idea for a YouTube episode, drawn from its own title and chapters. Unofficial concept.",
+  "link": "concepts/eleven-after-nine/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.5,
+  "vertical": true,
+  "tags": [
+   "trailers",
+   "shorts",
+   "youtube"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-nopc-film-mp4",
+  "kind": "v",
+  "src": "concepts/nopc/film.mp4",
+  "title": "NoPC: any screen is your screen",
+  "note": "A hotel TV, one stick, and the whole desktop appears. Concept film.",
+  "link": "concepts/nopc/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 10.7,
+  "vertical": false,
+  "tags": [
+   "hardware",
+   "ads",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-videodeck-film-mp4",
+  "kind": "v",
+  "src": "concepts/videodeck/film.mp4",
+  "title": "Videodeck: presenter to finished cut",
+  "note": "Pick a person, build the set, move the graphics and ship a vertical cut. Concept film.",
+  "link": "concepts/videodeck/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 19.0,
+  "vertical": false,
+  "tags": [
+   "saas",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-ai-lesson-3d-film-mp4",
+  "kind": "v",
+  "src": "concepts/ai-lesson-3d/film.mp4",
+  "title": "AI lesson with a 3D interface",
+  "note": "The camera moves to each button as it is pressed, so a viewer can repeat every step. Self-made sample, in Russian.",
+  "link": "concepts/ai-lesson-3d/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.0,
+  "vertical": false,
+  "tags": [
+   "lessons",
+   "motion",
+   "saas"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-sfs",
+  "kind": "p",
+  "src": "concepts/sfs/",
+  "title": "Sydney Film School: direct your first shot",
+  "note": "Pick a lens, light the scene and call action, all in the page. Homepage concept.",
+  "link": "concepts/sfs/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "3d"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-fairmont",
+  "kind": "p",
+  "src": "concepts/fairmont/",
+  "title": "Fairmont: a home that builds itself",
+  "note": "Drag the house to turn it, move the slider to go back a step, change the brick. Homepage concept.",
+  "link": "concepts/fairmont/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "3d"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-enchanted",
+  "kind": "p",
+  "src": "concepts/enchanted/",
+  "title": "Enchanted Adventure: park map",
+  "note": "Tap the map and a little explorer walks there, then try the hedge maze. Concept.",
+  "link": "concepts/enchanted/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "maps"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-cruise",
+  "kind": "p",
+  "src": "concepts/cruise/",
+  "title": "Cruise Whitsundays: pick your day",
+  "note": "Choose a day out and watch the boat sail the route. Concept.",
+  "link": "concepts/cruise/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "maps"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-spyre",
+  "kind": "p",
+  "src": "concepts/spyre/",
+  "title": "SPYRE: raise the building",
+  "note": "Scroll and the residence goes up floor by floor until last light. Concept.",
+  "link": "concepts/spyre/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "3d"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-capital",
+  "kind": "p",
+  "src": "concepts/capital/",
+  "title": "Capital Alliance: one window each",
+  "note": "Scroll to switch on the windows, each one a home or a hotel room. Homepage concept.",
+  "link": "concepts/capital/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-payce",
+  "kind": "p",
+  "src": "concepts/payce/",
+  "title": "PAYCE: 351 front doors",
+  "note": "Every new apartment gets its own door, sorted by type with one tap. Homepage concept.",
+  "link": "concepts/payce/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-hamton",
+  "kind": "p",
+  "src": "concepts/hamton/",
+  "title": "Hamton: 20 years, one street",
+  "note": "Two decades of projects drawn as one street you walk along. Homepage concept.",
+  "link": "concepts/hamton/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-billbergia",
+  "kind": "p",
+  "src": "concepts/billbergia/",
+  "title": "Billbergia homepage",
+  "note": "Four projects open like panels, each with its own photo. Homepage concept.",
+  "link": "concepts/billbergia/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-rose",
+  "kind": "p",
+  "src": "concepts/rose/",
+  "title": "Rose Group homepage",
+  "note": "Four communities and a question that helps you choose one. Homepage concept.",
+  "link": "concepts/rose/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-landream",
+  "kind": "p",
+  "src": "concepts/landream/",
+  "title": "Landream homepage",
+  "note": "One harbour-side project, told with large photos and very few words. Homepage concept.",
+  "link": "concepts/landream/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web"
+  ],
+  "new": true
+ },
+ {
   "id": "tosco-showreel-videos-lumi-the-last-letter-mp4",
   "kind": "v",
   "src": "tosco-showreel/videos/lumi-the-last-letter.mp4",
@@ -13,7 +710,8 @@
   "tags": [
    "animation",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco-showreel-videos-why-musk-spacex-shares-mp4",
@@ -29,8 +727,10 @@
   "tags": [
    "animation",
    "youtube",
-   "motion"
-  ]
+   "motion",
+   "lessons"
+  ],
+  "new": false
  },
  {
   "id": "tosco042-lake-at-dawn-final-mp4",
@@ -47,7 +747,8 @@
    "motion",
    "3d",
    "animation"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-samples-streak-mp4",
@@ -65,7 +766,8 @@
    "saas",
    "apps",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "farmeth-github-io-media-full-blip-mp4",
@@ -82,7 +784,8 @@
    "animation",
    "saas",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-samples-halcyon-mp4",
@@ -98,7 +801,8 @@
   "tags": [
    "motion",
    "brand"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-samples-josh-vector-studio-mp4",
@@ -114,7 +818,8 @@
   "tags": [
    "motion",
    "brand"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-samples-on-the-road-mp4",
@@ -130,8 +835,10 @@
   "tags": [
    "motion",
    "animation",
-   "youtube"
-  ]
+   "youtube",
+   "maps"
+  ],
+  "new": false
  },
  {
   "id": "tosco042-qisma-v2-s1-ar-916-mp4",
@@ -147,8 +854,10 @@
   "tags": [
    "apps",
    "motion",
-   "shorts"
-  ]
+   "shorts",
+   "trailers"
+  ],
+  "new": false
  },
  {
   "id": "tosco042-qisma-v2-s2-en-916-mp4",
@@ -165,8 +874,10 @@
    "apps",
    "motion",
    "shorts",
-   "saas"
-  ]
+   "saas",
+   "trailers"
+  ],
+  "new": false
  },
  {
   "id": "video-samples-tosco-bot-spine-preview-tosco-bot-preview-mp4",
@@ -181,7 +892,8 @@
   "vertical": false,
   "tags": [
    "animation"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-talking-head-hoot-talking-mp4",
@@ -198,7 +910,8 @@
    "animation",
    "3d",
    "ai-video"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-scholarhawk-hawk-hawk-talking-mp4",
@@ -215,7 +928,8 @@
    "animation",
    "ai-video",
    "3d"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "vexora-logo-media-vexora-logo-rotating-mp4",
@@ -232,7 +946,8 @@
    "brand",
    "3d",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-neoh-slides-neoh-01-animated-mp4",
@@ -249,7 +964,8 @@
    "motion",
    "brand",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-rive-pond",
@@ -266,7 +982,8 @@
    "animation",
    "motion",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "explainer-videos",
@@ -282,8 +999,10 @@
   "tags": [
    "youtube",
    "saas",
-   "motion"
-  ]
+   "motion",
+   "lessons"
+  ],
+  "new": false
  },
  {
   "id": "zhe05wf-ajy",
@@ -299,7 +1018,8 @@
   "tags": [
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "fwy6jgch9sa",
@@ -315,7 +1035,8 @@
   "tags": [
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "new-shorts-v-skeleton-mp4",
@@ -332,7 +1053,8 @@
    "animation",
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "new-shorts-v-whale-mp4",
@@ -349,7 +1071,8 @@
    "animation",
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "new-shorts-v-black-hole-mp4",
@@ -366,7 +1089,8 @@
    "animation",
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "new-shorts-v-road-mp4",
@@ -383,8 +1107,10 @@
    "3d",
    "shorts",
    "youtube",
-   "animation"
-  ]
+   "animation",
+   "lessons"
+  ],
+  "new": false
  },
  {
   "id": "new-shorts-v-aqueduct-mp4",
@@ -401,8 +1127,10 @@
    "3d",
    "shorts",
    "youtube",
-   "animation"
-  ]
+   "animation",
+   "lessons"
+  ],
+  "new": false
  },
  {
   "id": "farmeth-github-io-untold-in-60-baby-food-ransom-mp4",
@@ -420,7 +1148,8 @@
    "youtube",
    "animation",
    "ai-video"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "farmeth-github-io-impossibly-built-videos-axolotl-mp4",
@@ -436,7 +1165,8 @@
   "tags": [
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "farmeth-github-io-impossibly-built-videos-cheetah-mp4",
@@ -452,7 +1182,8 @@
   "tags": [
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "farmeth-github-io-impossibly-built-videos-great-white-shark-",
@@ -468,7 +1199,8 @@
   "tags": [
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "farmeth-github-io-impossibly-built-videos-owl-mp4",
@@ -484,7 +1216,8 @@
   "tags": [
    "shorts",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "vexora-one-way-doors-vexora-one-way-doors-mp4",
@@ -501,7 +1234,8 @@
    "shorts",
    "talking-head",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "vexora-crazy-edit-vexora-crazy-30s-mp4",
@@ -517,7 +1251,8 @@
   "tags": [
    "shorts",
    "talking-head"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-uploads-vexora-submission-better-hands-20s-mp4",
@@ -534,7 +1269,8 @@
    "shorts",
    "talking-head",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "rubio-frontier-edit-video-mp4",
@@ -551,7 +1287,8 @@
    "shorts",
    "talking-head",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-founder-shorts-1-empty-paper-mp4",
@@ -567,7 +1304,8 @@
   "tags": [
    "talking-head",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-founder-shorts-2-clown-castle-mp4",
@@ -583,7 +1321,8 @@
   "tags": [
    "talking-head",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-founder-shorts-3-40000-messages-mp4",
@@ -599,7 +1338,8 @@
   "tags": [
    "talking-head",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-founder-shorts-4-999-things-mp4",
@@ -615,7 +1355,8 @@
   "tags": [
    "talking-head",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "linkedin-clips",
@@ -631,7 +1372,8 @@
   "tags": [
    "talking-head",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "gala-recap-sample-gala-recap-2026-mp4",
@@ -647,7 +1389,8 @@
   "tags": [
    "youtube",
    "ads"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "lost-things-sample-boot-camp-re-edit-mp4",
@@ -663,7 +1406,8 @@
   "tags": [
    "youtube",
    "talking-head"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "seoul-reels",
@@ -679,7 +1423,8 @@
   "tags": [
    "shorts",
    "ads"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-saas-explainers-cashlane-mp4",
@@ -696,7 +1441,8 @@
    "saas",
    "motion",
    "apps"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-saas-explainers-spool-mp4",
@@ -712,7 +1458,8 @@
   "tags": [
    "saas",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-saas-explainers-lionbox-mp4",
@@ -728,7 +1475,8 @@
   "tags": [
    "saas",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-saas-explainers-robot-boss-mp4",
@@ -744,7 +1492,8 @@
   "tags": [
    "saas",
    "animation"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-samples-ledgerly-mp4",
@@ -760,7 +1509,8 @@
   "tags": [
    "saas",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-orka-launch-mp4",
@@ -775,7 +1525,8 @@
   "vertical": true,
   "tags": [
    "saas"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-donemail-launch-mp4",
@@ -791,7 +1542,8 @@
   "tags": [
    "saas",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-macless-walkthrough-mp4",
@@ -806,7 +1558,8 @@
   "vertical": false,
   "tags": [
    "saas"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-walkthisplan-launch-mp4",
@@ -822,7 +1575,8 @@
   "tags": [
    "saas",
    "apps"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-wisenest-launch-mp4",
@@ -838,7 +1592,8 @@
   "tags": [
    "saas",
    "apps"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-akka-explainer-mp4",
@@ -853,8 +1608,10 @@
   "vertical": true,
   "tags": [
    "saas",
-   "motion"
-  ]
+   "motion",
+   "lessons"
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-ascripto-launch-mp4",
@@ -869,7 +1626,8 @@
   "vertical": false,
   "tags": [
    "saas"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-dialvo-launch-film-mp4",
@@ -884,7 +1642,8 @@
   "vertical": false,
   "tags": [
    "saas"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-groupfactor-launch-mp4",
@@ -899,7 +1658,8 @@
   "vertical": false,
   "tags": [
    "saas"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-norimate-launch-mp4",
@@ -916,7 +1676,8 @@
    "saas",
    "animation",
    "apps"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-privatize-launch-mp4",
@@ -932,7 +1693,8 @@
   "tags": [
    "saas",
    "apps"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-vcxplore-launch-mp4",
@@ -947,7 +1709,8 @@
   "vertical": false,
   "tags": [
    "saas"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-heygen-dialogue-v-inperson-en-mp4",
@@ -963,7 +1726,8 @@
   "tags": [
    "ai-video",
    "talking-head"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "sunshine-reset-sample",
@@ -979,7 +1743,8 @@
   "tags": [
    "apps",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "theory-app-sample",
@@ -994,8 +1759,10 @@
   "vertical": false,
   "tags": [
    "apps",
-   "web"
-  ]
+   "web",
+   "lessons"
+  ],
+  "new": false
  },
  {
   "id": "automakers",
@@ -1012,7 +1779,8 @@
    "web",
    "3d",
    "brand"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-my-auto",
@@ -1027,7 +1795,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-marios-auto",
@@ -1042,7 +1811,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-liams-auto-repair",
@@ -1057,7 +1827,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-bargain-auto",
@@ -1072,7 +1843,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-algburi-auto",
@@ -1087,7 +1859,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-cusos-auto",
@@ -1102,7 +1875,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-dg-5th-street",
@@ -1117,7 +1891,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-ants-auto-tow",
@@ -1132,7 +1907,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-resurrected-auto",
@@ -1147,7 +1923,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "automakers-kx-auto",
@@ -1162,7 +1939,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "ink-tales-tees",
@@ -1179,7 +1957,8 @@
    "web",
    "brand",
    "ecommerce"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "seva-darshan-concept",
@@ -1194,7 +1973,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-firsthold-walkthrough-mp4",
@@ -1209,7 +1989,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-firsthold",
@@ -1224,7 +2005,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-telltale",
@@ -1239,7 +2021,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-nationalpak",
@@ -1254,7 +2037,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-powerhouse",
@@ -1269,7 +2053,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-adorncroft",
@@ -1285,7 +2070,8 @@
   "tags": [
    "ecommerce",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "shopify-cro-demo",
@@ -1300,7 +2086,8 @@
   "vertical": false,
   "tags": [
    "ecommerce"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "cleatwarehouse-concept",
@@ -1316,7 +2103,8 @@
   "tags": [
    "ecommerce",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "cleatwarehouse-audit",
@@ -1331,7 +2119,8 @@
   "vertical": false,
   "tags": [
    "ecommerce"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-ads-redesign",
@@ -1346,7 +2135,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-ads-seo",
@@ -1361,7 +2151,8 @@
   "vertical": false,
   "tags": [
    "ecommerce"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-ads-qa",
@@ -1377,7 +2168,8 @@
   "tags": [
    "ecommerce",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-solidus",
@@ -1393,7 +2185,8 @@
   "tags": [
    "ecommerce",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-blockvora",
@@ -1408,7 +2201,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-kajabi-firebase",
@@ -1423,7 +2217,8 @@
   "vertical": false,
   "tags": [
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-legibility",
@@ -1439,7 +2234,8 @@
   "tags": [
    "web",
    "brand"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "https-independent-shot-flow-pro-base44-app",
@@ -1455,7 +2251,8 @@
   "tags": [
    "web",
    "apps"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "https-fix-list-pulse-base44-app",
@@ -1471,7 +2268,8 @@
   "tags": [
    "web",
    "apps"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco-showreel-videos-maple-street-mp4",
@@ -1488,7 +2286,8 @@
    "3d",
    "animation",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-cosine-c20-film-1080p-mp4",
@@ -1505,7 +2304,8 @@
    "3d",
    "hardware",
    "motion"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "pharma-vial-sample-img-turntable-mp4",
@@ -1522,7 +2322,8 @@
    "3d",
    "ecommerce",
    "brand"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-akerf-exploded-16x9-mp4",
@@ -1538,7 +2339,8 @@
   "tags": [
    "3d",
    "hardware"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-akerf-teaser-16x9-mp4",
@@ -1554,8 +2356,10 @@
   "tags": [
    "3d",
    "hardware",
-   "ads"
-  ]
+   "ads",
+   "trailers"
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-akerf-booth-loop-mp4",
@@ -1571,7 +2375,8 @@
   "tags": [
    "3d",
    "hardware"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-exotechhk-teaser-16x9-mp4",
@@ -1587,8 +2392,10 @@
   "tags": [
    "3d",
    "hardware",
-   "ads"
-  ]
+   "ads",
+   "trailers"
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-exotechhk-booth-loop-mp4",
@@ -1604,7 +2411,8 @@
   "tags": [
    "3d",
    "hardware"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-lake-at-dawn-layout3d-mp4",
@@ -1619,7 +2427,8 @@
   "vertical": false,
   "tags": [
    "3d"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "vexora-logo",
@@ -1636,7 +2445,8 @@
    "brand",
    "3d",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "agent-icons",
@@ -1653,7 +2463,8 @@
    "brand",
    "3d",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-blender-gallery",
@@ -1669,7 +2480,8 @@
   "tags": [
    "3d",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "https-contra-com-p-rbfwgqkp-modular-robot-arm-3-d-launch-fil",
@@ -1685,7 +2497,8 @@
   "tags": [
    "3d",
    "hardware"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "the-bride-asked-for-me-film-mp4",
@@ -1701,7 +2514,8 @@
   "tags": [
    "ai-video",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco-showreel-videos-boardroom-ai-drama-mp4",
@@ -1717,7 +2531,8 @@
   "tags": [
    "ai-video",
    "ads"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-samples-dawn-mp4",
@@ -1734,7 +2549,8 @@
    "ads",
    "shorts",
    "apps"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tydal-sample-reel-v2-mp4",
@@ -1750,7 +2566,8 @@
   "tags": [
    "ads",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-onehot-ritual-ad-v3-mp4",
@@ -1766,7 +2583,8 @@
   "tags": [
    "ads",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-onehot-offer-ad-mp4",
@@ -1782,7 +2600,8 @@
   "tags": [
    "ads",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-anderson-winter-ad-mp4",
@@ -1798,7 +2617,8 @@
   "tags": [
    "ads",
    "animation"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-bellamere-venue-ad-mp4",
@@ -1813,7 +2633,8 @@
   "vertical": true,
   "tags": [
    "ads"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "video-samples-v-rpc-brand-film-mp4",
@@ -1829,7 +2650,8 @@
   "tags": [
    "ads",
    "brand"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "script-samples-drama",
@@ -1845,7 +2667,8 @@
   "tags": [
    "ai-video",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "script-samples-reels",
@@ -1861,7 +2684,8 @@
   "tags": [
    "shorts",
    "saas"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-jiro",
@@ -1876,7 +2700,8 @@
   "vertical": false,
   "tags": [
    "brand"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-thehotls",
@@ -1892,7 +2717,8 @@
   "tags": [
    "brand",
    "web"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-being-well",
@@ -1908,7 +2734,8 @@
   "tags": [
    "brand",
    "youtube"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-prospect",
@@ -1924,7 +2751,8 @@
   "tags": [
    "brand",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-silverthread",
@@ -1940,7 +2768,8 @@
   "tags": [
    "brand",
    "shorts"
-  ]
+  ],
+  "new": false
  },
  {
   "id": "tosco042-fitness-lut",
@@ -1955,6 +2784,7 @@
   "vertical": false,
   "tags": [
    "brand"
-  ]
+  ],
+  "new": false
  }
 ]

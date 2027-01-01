@@ -4,9 +4,12 @@ CATS = {
  "youtube":("YouTube & long-form","Video","YouTube editor, faceless channels","My own channels plus long-form explainers, films and story edits."),
  "talking-head":("Talking-head & podcast clips","Video","podcast clipper, founder content","Long interviews cut down to the one moment worth sharing, with calm captions."),
  "ads":("Ads for brands & local business","Video","ad editor, DTC and local brands","Short ads that sell one idea: offer, ritual, season or venue."),
+ "trailers":("Trailers & teasers","Video","game trailer, episode teaser","Short trailers for games, episodes and products: one hook, one promise, one end card."),
  "ai-video":("AI video, AI drama & avatars","Video","AI video creator","Story-led AI films, AI ads and talking avatars, written and cut by me."),
  "motion":("Motion graphics & kinetic type","Motion","motion designer","Type, UI and logo motion with clean easing and every move landing on a word."),
  "animation":("2D animation & explainers","Motion","2D animator, explainer studio","Drawn characters, rigs and cartoon explainers."),
+ "lessons":("Lessons & how-it-works","Motion","course creator, education studio","One idea explained with moving pictures, so the viewer can repeat it."),
+ "maps":("Maps & travel","Motion","travel channel, tour company","Animated routes and maps you can tap."),
  "saas":("SaaS launch & product films","Motion","launch video, product demo","Launch films and UI animation that show the product doing its one job."),
  "apps":("App teasers & mobile launches","Motion","app promo, App Store video","Short vertical teasers for apps, in more than one language."),
  "3d":("3D, Blender & product renders","3D","3D artist, product visualisation","Blender films, photoreal product models, turntables and exploded views."),
@@ -18,29 +21,29 @@ CATS = {
 BRANCHES=["Video","Motion","3D","Web & brand"]
 TAGS = {
  "tosco-showreel/videos/lumi-the-last-letter.mp4":"animation youtube",
- "tosco-showreel/videos/why-musk-spacex-shares.mp4":"animation youtube motion",
+ "tosco-showreel/videos/why-musk-spacex-shares.mp4":"animation youtube motion lessons",
  "tosco042/lake-at-dawn/final.mp4":"motion 3d animation",
  "tosco042/samples/streak.mp4":"animation saas apps motion",
  "FarmETH.github.io/media/full/blip.mp4":"animation saas motion",
  "tosco042/samples/halcyon.mp4":"motion brand",
  "tosco042/samples/josh-vector-studio.mp4":"motion brand",
- "tosco042/samples/on-the-road.mp4":"motion animation youtube",
- "tosco042/qisma/v2_s1_ar_916.mp4":"apps motion shorts",
- "tosco042/qisma/v2_s2_en_916.mp4":"apps motion shorts saas",
+ "tosco042/samples/on-the-road.mp4":"motion animation youtube maps",
+ "tosco042/qisma/v2_s1_ar_916.mp4":"apps motion shorts trailers",
+ "tosco042/qisma/v2_s2_en_916.mp4":"apps motion shorts saas trailers",
  "video-samples/tosco-bot-spine/preview/tosco-bot_preview.mp4":"animation",
  "tosco042/talking-head/hoot-talking.mp4":"animation 3d ai-video",
  "tosco042/scholarhawk/hawk/hawk-talking.mp4":"animation ai-video 3d",
  "vexora-logo/media/Vexora_logo_rotating.mp4":"brand 3d motion",
  "video-samples/neoh/slides/neoh-01-animated.mp4":"motion brand shorts",
  "tosco042/rive-pond/":"animation motion web",
- "explainer-videos/":"youtube saas motion",
+ "explainer-videos/":"youtube saas motion lessons",
  "zhe05wf_AjY":"shorts youtube",
  "fWY6jGCh9sA":"shorts youtube",
  "new-shorts/v/skeleton.mp4":"animation shorts youtube",
  "new-shorts/v/whale.mp4":"animation shorts youtube",
  "new-shorts/v/black-hole.mp4":"animation shorts youtube",
- "new-shorts/v/road.mp4":"3d shorts youtube animation",
- "new-shorts/v/aqueduct.mp4":"3d shorts youtube animation",
+ "new-shorts/v/road.mp4":"3d shorts youtube animation lessons",
+ "new-shorts/v/aqueduct.mp4":"3d shorts youtube animation lessons",
  "FarmETH.github.io/untold-in-60/baby-food-ransom.mp4":"shorts youtube animation ai-video",
  "FarmETH.github.io/impossibly-built/videos/axolotl.mp4":"shorts youtube",
  "FarmETH.github.io/impossibly-built/videos/cheetah.mp4":"shorts youtube",
@@ -68,7 +71,7 @@ TAGS = {
  "video-samples/v/macless-walkthrough.mp4":"saas",
  "video-samples/v/walkthisplan-launch.mp4":"saas apps",
  "video-samples/v/wisenest-launch.mp4":"saas apps",
- "video-samples/v/akka-explainer.mp4":"saas motion",
+ "video-samples/v/akka-explainer.mp4":"saas motion lessons",
  "video-samples/v/ascripto-launch.mp4":"saas",
  "video-samples/v/dialvo-launch-film.mp4":"saas",
  "video-samples/v/groupfactor-launch.mp4":"saas",
@@ -77,7 +80,7 @@ TAGS = {
  "video-samples/v/vcxplore-launch.mp4":"saas",
  "video-samples/heygen-dialogue/v/inperson_en.mp4":"ai-video talking-head",
  "sunshine-reset-sample/":"apps web",
- "theory-app-sample/":"apps web",
+ "theory-app-sample/":"apps web lessons",
  "automakers/":"web 3d brand",
  "automakers/my-auto/":"web",
  "automakers/marios-auto/":"web",
@@ -113,9 +116,9 @@ TAGS = {
  "tosco042/cosine-c20/film_1080p.mp4":"3d hardware motion",
  "pharma-vial-sample/img/turntable.mp4":"3d ecommerce brand",
  "video-samples/v/akerf-exploded-16x9.mp4":"3d hardware",
- "video-samples/v/akerf-teaser-16x9.mp4":"3d hardware ads",
+ "video-samples/v/akerf-teaser-16x9.mp4":"3d hardware ads trailers",
  "video-samples/v/akerf-booth-loop.mp4":"3d hardware",
- "video-samples/v/exotechhk-teaser-16x9.mp4":"3d hardware ads",
+ "video-samples/v/exotechhk-teaser-16x9.mp4":"3d hardware ads trailers",
  "video-samples/v/exotechhk-booth-loop.mp4":"3d hardware",
  "tosco042/lake-at-dawn/layout3d.mp4":"3d",
  "vexora-logo/":"brand 3d web",
@@ -140,3 +143,13 @@ TAGS = {
  "tosco042/silverthread/":"brand shorts",
  "tosco042/fitness-lut/":"brand",
 }
+# new samples: their categories are on the same line as the rest of their data, in samples.py
+from samples import as_tags
+TAGS.update(as_tags())
+
+# short addresses: https://farmeth.github.io/<address>/ shows the same list as /work/<category>/
+ADDR = {c: c for c in CATS}
+ADDR.update({"shorts":"reels","web":"websites","ecommerce":"shopify"})
+# groups made of other categories (videos only). They have a short address and no /work/ page.
+UNION = {"product-films":("Product films","Motion","launch video, product demo","Launch and product clips for apps, software, machines and devices.",("hardware","saas","apps"))}
+ADDR.update({c: c for c in UNION})

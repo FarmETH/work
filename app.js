@@ -30,6 +30,12 @@ function draw(c,animate){const svg=c.querySelector('svg.wires');if(!svg)return;s
     n.addEventListener('mouseenter',()=>on(true));n.addEventListener('mouseleave',()=>on(false));n.addEventListener('focus',()=>on(true));n.addEventListener('blur',()=>on(false))})}
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>document.querySelectorAll('[data-map]').forEach(c=>{if(c._drawn){c.querySelectorAll('.node').forEach(n=>n._wire=[]);draw(c,false)}}),150)});
 document.fonts&&document.fonts.ready.then(()=>document.querySelectorAll('[data-map]').forEach(c=>{if(c._drawn){c.querySelectorAll('.node').forEach(n=>n._wire=[]);draw(c,false)}}));
+// grid: fill the shortest column in order, so the first pieces are the ones on top
+const grids=[...document.querySelectorAll('.grid')];grids.forEach(g=>g._it=[...g.children]);
+function lay(){const nar=innerWidth<=760,min=nar?150:290,gap=nar?10:16,max=nar?2:3;grids.forEach(g=>{const n=Math.max(1,Math.min(max,Math.floor((g.clientWidth+gap)/(min+gap))));if(g._n===n)return;g._n=n;
+  const cs=Array.from({length:n},()=>document.createElement('div'));g.classList.add('js');g.replaceChildren(...cs);
+  g._it.forEach(i=>cs.reduce((a,b)=>b.offsetHeight<a.offsetHeight-4?b:a).appendChild(i))})}
+lay();addEventListener('resize',lay);
 const lb=document.querySelector('.lb');
 if(lb){const v=lb.querySelector('video'),cap=lb.querySelector('.cap');let last;
   const close=()=>{lb.classList.remove('open');v.pause();v.removeAttribute('src');v.load();last&&last.focus()};
