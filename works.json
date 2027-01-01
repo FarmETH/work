@@ -1,5 +1,23 @@
 [
  {
+  "id": "concepts-solcor-cables-film-mp4",
+  "kind": "v",
+  "src": "concepts/solcor-cables/film.mp4",
+  "title": "No cable, no sound",
+  "note": "A 14-second 3D booth film for coiled guitar cables. On the page it stays silent until you plug a cable into the amp. Concept.",
+  "link": "concepts/solcor-cables/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 13.928563,
+  "vertical": false,
+  "tags": [
+   "hardware",
+   "3d",
+   "ads"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-electro-reel-film-mp4",
   "kind": "v",
   "src": "concepts/electro-reel/film.mp4",
