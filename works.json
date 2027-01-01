@@ -1,5 +1,59 @@
 [
  {
+  "id": "concepts-marine-doggy-film-mp4",
+  "kind": "v",
+  "src": "concepts/marine-doggy/film.mp4",
+  "title": "Three sizes for different strides",
+  "note": "A 13-second 3D booth film: a small dog walks in the water, then the tank grows for bigger dogs.",
+  "link": "concepts/marine-doggy/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.9,
+  "vertical": false,
+  "tags": [
+   "3d",
+   "hardware",
+   "ads"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-taperec-film-mp4",
+  "kind": "v",
+  "src": "concepts/taperec/film.mp4",
+  "title": "Eject. Pull. Swap.",
+  "note": "A 13-second vertical app film: a cassette is swapped, the REC key goes down and the reels turn.",
+  "link": "concepts/taperec/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 13.363625,
+  "vertical": true,
+  "tags": [
+   "apps",
+   "motion",
+   "shorts"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-hiss-cards-film-mp4",
+  "kind": "v",
+  "src": "concepts/hiss-cards/film.mp4",
+  "title": "Let the cats out",
+  "note": "A 13-second 2D cartoon for a card game: one smug cat, one card, then chaos.",
+  "link": "concepts/hiss-cards/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.666667,
+  "vertical": true,
+  "tags": [
+   "animation",
+   "ads",
+   "shorts"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-hotel-simulator-film-mp4",
   "kind": "v",
   "src": "concepts/hotel-simulator/film.mp4",
