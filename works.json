@@ -1,5 +1,22 @@
 [
  {
+  "id": "concepts-coach-site",
+  "kind": "p",
+  "src": "concepts/coach-site/",
+  "title": "Quiet questions",
+  "note": "A calm one-page site for a psychologist, in Russian: a tangled thread comes undone as you read and leads to the booking form.",
+  "link": "concepts/coach-site/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "brand"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-webinar-landing",
   "kind": "p",
   "src": "concepts/webinar-landing/",

@@ -4,6 +4,7 @@ Strongest first: this order is the order on every page. The first category is th
 Categories: shorts youtube talking-head ads trailers ai-video | motion animation lessons maps saas apps | 3d hardware | web ecommerce brand
 Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped with a warning."""
 SAMPLES = [
+("coach-site", "site", "Quiet questions", "A calm one-page site for a psychologist, in Russian: a tangled thread comes undone as you read and leads to the booking form.", "web brand"),
  ("webinar-landing","site","A webinar page with a ticket that tears off","The guest signs up, gets a ticket with their name and saves the date to a calendar. In Russian. Concept.","web motion"),
  ("quiet-studio","site","An hour without calls","One thought per screen, and a clock whose hand moves as you read. In Russian. Concept.","web motion"),
  ("limitless-living","film","January 1st isn't a deadline","A red stamp cracks and a plant grows through the calendar page. Vertical idea for a podcast's new season. Concept.","shorts motion ads"),
