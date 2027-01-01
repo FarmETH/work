@@ -1,5 +1,22 @@
 [
  {
+  "id": "concepts-electro-reel-film-mp4",
+  "kind": "v",
+  "src": "concepts/electro-reel/film.mp4",
+  "title": "Why does hair grow back? (Russian)",
+  "note": "13-second vertical explainer: cut, regrow, dive to the root, one spark. Self-made concept with big captions.",
+  "link": "concepts/electro-reel/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.6,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "animation"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-wakaeat-film-mp4",
   "kind": "v",
   "src": "concepts/wakaeat/film.mp4",
