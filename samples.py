@@ -4,6 +4,7 @@ Strongest first: this order is the order on every page. The first category is th
 Categories: shorts youtube talking-head ads trailers ai-video | motion animation lessons maps saas apps | 3d hardware | web ecommerce brand
 Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped with a warning."""
 SAMPLES = [
+    ("car-vlog-opening","film","A 22-second car vlog opening","A 35-minute race to the sunrise, and a payoff that is already on screen in the first second. Practice edit on stock footage.","youtube"),
  ("blender-product-clip","film","Headphones in metal, fabric and leather","A dial clicks on the beat, the parts burst open and close again, then one full turn. Modelled, animated and rendered in Blender. Self-made.","3d hardware motion"),
  ("blender-character-shot","film","Nub and the present that knocks back","A small horned character reaches for a present, gets a fright and makes friends with it. One shot, animated in Blender. Self-made.","3d animation"),
  ("ninth-legion","film","The Ninth Legion: camp","A Roman legion marches at night, makes camp, and one name is crossed off the list. 3D game trailer idea. Concept.","trailers 3d animation"),

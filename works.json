@@ -1,5 +1,21 @@
 [
  {
+  "id": "concepts-car-vlog-opening-film-mp4",
+  "kind": "v",
+  "src": "concepts/car-vlog-opening/film.mp4",
+  "title": "A 22-second car vlog opening",
+  "note": "A 35-minute race to the sunrise, and a payoff that is already on screen in the first second. Practice edit on stock footage.",
+  "link": "concepts/car-vlog-opening/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 21.708333,
+  "vertical": false,
+  "tags": [
+   "youtube"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-blender-product-clip-film-mp4",
   "kind": "v",
   "src": "concepts/blender-product-clip/film.mp4",
