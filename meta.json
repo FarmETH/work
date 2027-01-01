@@ -15,8 +15,10 @@
 },
 "concepts-devrevenue-film-mp4": {
 "thumb": "thumbs/concepts-devrevenue-film-mp4.jpg",
-"ok": false,
-"err": "not live yet"
+"w": 1920,
+"h": 1080,
+"dur": 12.666667,
+"ok": true
 },
 "concepts-floorball-league-film-mp4": {
 "thumb": "thumbs/concepts-floorball-league-film-mp4.jpg",
