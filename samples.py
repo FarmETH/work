@@ -4,6 +4,8 @@ Strongest first: this order is the order on every page. The first category is th
 Categories: shorts youtube talking-head ads trailers ai-video | motion animation lessons maps saas apps | 3d hardware | web ecommerce brand
 Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped with a warning."""
 SAMPLES = [
+("floorball-league", "film", "Every touch is yours", "A 12-second 3D trailer idea for a floorball game: one ball, one stick, one goal.", "trailers 3d animation"),
+("linq-golf", "film", "One spot left?", "A 12-second character film for a golf app: three player tags find the missing three golfers.", "animation saas apps"),
 ("coach-site", "site", "Quiet questions", "A calm one-page site for a psychologist, in Russian: a tangled thread comes undone as you read and leads to the booking form.", "web brand"),
  ("webinar-landing","site","A webinar page with a ticket that tears off","The guest signs up, gets a ticket with their name and saves the date to a calendar. In Russian. Concept.","web motion"),
  ("quiet-studio","site","An hour without calls","One thought per screen, and a clock whose hand moves as you read. In Russian. Concept.","web motion"),

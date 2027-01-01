@@ -1,5 +1,41 @@
 [
  {
+  "id": "concepts-floorball-league-film-mp4",
+  "kind": "v",
+  "src": "concepts/floorball-league/film.mp4",
+  "title": "Every touch is yours",
+  "note": "A 12-second 3D trailer idea for a floorball game: one ball, one stick, one goal.",
+  "link": "concepts/floorball-league/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.4,
+  "vertical": false,
+  "tags": [
+   "trailers",
+   "3d",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-linq-golf-film-mp4",
+  "kind": "v",
+  "src": "concepts/linq-golf/film.mp4",
+  "title": "One spot left?",
+  "note": "A 12-second character film for a golf app: three player tags find the missing three golfers.",
+  "link": "concepts/linq-golf/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.566667,
+  "vertical": false,
+  "tags": [
+   "animation",
+   "saas",
+   "apps"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-coach-site",
   "kind": "p",
   "src": "concepts/coach-site/",
