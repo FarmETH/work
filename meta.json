@@ -13,6 +13,20 @@
 "dur": 12.9,
 "ok": true
 },
+"concepts-sol-light-film-mp4": {
+"thumb": "thumbs/concepts-sol-light-film-mp4.jpg",
+"w": 1080,
+"h": 1920,
+"dur": 15.0,
+"ok": true
+},
+"concepts-bherdy-film-mp4": {
+"thumb": "thumbs/concepts-bherdy-film-mp4.jpg",
+"w": 1080,
+"h": 1920,
+"dur": 12.833333,
+"ok": true
+},
 "concepts-starposure-film-mp4": {
 "thumb": "thumbs/concepts-starposure-film-mp4.jpg",
 "w": 1920,

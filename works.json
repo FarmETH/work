@@ -36,6 +36,42 @@
   "new": true
  },
  {
+  "id": "concepts-sol-light-film-mp4",
+  "kind": "v",
+  "src": "concepts/sol-light/film.mp4",
+  "title": "Be seen in the moments that matter",
+  "note": "A 15-second 3D film for a wheelchair light: a dark crosswalk, one click of the switch, and the light comes on.",
+  "link": "concepts/sol-light/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 15.0,
+  "vertical": true,
+  "tags": [
+   "hardware",
+   "3d",
+   "ads"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-bherdy-film-mp4",
+  "kind": "v",
+  "src": "concepts/bherdy/film.mp4",
+  "title": "Tees. Balls. Marker.",
+  "note": "A 13-second vertical film for a golf skort: tees slide into their holders, a marker snaps on, a ball disappears.",
+  "link": "concepts/bherdy/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.833333,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "ecommerce",
+   "shorts"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-starposure-film-mp4",
   "kind": "v",
   "src": "concepts/starposure/film.mp4",

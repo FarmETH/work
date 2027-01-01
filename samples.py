@@ -6,7 +6,9 @@ Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped 
 SAMPLES = [
 ("wakaeat", "film", "One dish, three sides", "A 14-second 3D film for a food delivery app: one plate of jollof rice is ordered on a phone, cooked, carried by a rider and opened at the door. Vertical concept.", "shorts ads apps"),
 ("marine-doggy", "film", "Three sizes for different strides", "A 13-second 3D booth film: a small dog walks in the water, then the tank grows for bigger dogs.", "3d hardware ads"),
-("starposure", "film", "From a map pin to the Milky Way", "A 13-second film for a night sky app: a pin lands, the camera drops to the ground and the stars turn.", "apps motion 3d"),
+("sol-light", "film", "Be seen in the moments that matter", "A 15-second 3D film for a wheelchair light: a dark crosswalk, one click of the switch, and the light comes on.", "hardware 3d ads"),
+    ("bherdy", "film", "Tees. Balls. Marker.", "A 13-second vertical film for a golf skort: tees slide into their holders, a marker snaps on, a ball disappears.", "ads ecommerce shorts"),
+    ("starposure", "film", "From a map pin to the Milky Way", "A 13-second film for a night sky app: a pin lands, the camera drops to the ground and the stars turn.", "apps motion 3d"),
     ("witch-shop", "film", "Your first customer is here", "A 13-second game trailer idea: a cauldron warms up, bottles land on the shelves and a polite dragon walks in.", "trailers 3d animation"),
     ("oat-paw", "film", "Old jeans, new bandana", "A 12-second vertical film for a dog brand: old jeans become a bandana and a carrot becomes jerky.", "ads ecommerce shorts"),
     ("elite-golf-sleeve", "film", "One click, one dry grip", "A 13-second vertical product film: morning dew, a magnet that closes with one click, and a dry golf grip.", "ads 3d shorts"),
