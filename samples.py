@@ -28,6 +28,7 @@ SAMPLES = [
  ("doughspy","film","DoughSPY: one night of rising","The dough doubles overnight while you sleep, and the phone says when it is ready. Vertical concept.","shorts ads hardware"),
  ("motionvox","film","MotionVox: one line, five languages","One mouth says one line in five languages, and the letters of each move in their own way. Concept film.","motion saas"),
  ("vilu","film","Vilu: the Tokyo biscuit packet","A Japanese label, one photo, the words in English and a clear answer. Vertical concept.","apps shorts ads"),
+ ("lines-of-battle","film","Lines of Battle: both plans run at once","Two armies get their orders, move at the same time and collide. Drawn storyboard, not game footage.","trailers animation"),
  ("casegrid","film","CaseGrid: the answer and the process","Every card swap has a cost, until the process score lands. Vertical concept.","apps shorts saas"),
  ("free-spirit","film","31 drinks, counted in 10 seconds","Cans drop in one by one while the day counter runs to 31. Vertical concept for Free Spirit Drink Co.","ads shorts motion"),
  ("plugkit","film","PlugKit: one sentence, first post","One typed sentence, the ticks land one by one, and the post is scheduled. Vertical concept.","saas shorts ads"),
