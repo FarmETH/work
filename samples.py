@@ -4,6 +4,15 @@ Strongest first: this order is the order on every page. The first category is th
 Categories: shorts youtube talking-head ads trailers ai-video | motion animation lessons maps saas apps | 3d hardware | web ecommerce brand
 Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped with a warning."""
 SAMPLES = [
+ ("catomino","film","Catomino: every cat has opinions","A picky cat refuses its place, finds a better one, and the last cat completes the grid. Drawn game trailer idea. Concept.","trailers animation motion"),
+ ("plastic-game","film","Plastic: the toy tank fires","One still toy tank on a wooden bridge, then the bridge comes apart and a helicopter sweeps in. 3D game trailer idea. Concept.","trailers 3d animation"),
+ ("zeropact","film","ZeroPact: from data to decisions","Loose data points become a shoe, and five labels land on one product card. Concept film.","saas 3d motion"),
+ ("under-the-greens","film","Under The Greens: a golf film opening","A keeper mows at dawn, the title sits under the green, and a road runs across the map. Documentary opening idea. Concept.","youtube motion maps"),
+ ("case-file-opening","film","The Empty Wall: 1911","A 24-second documentary opening on the theft of the Mona Lisa: case notes, a timeline, a map and an evidence board. Self-made sample.","youtube maps motion"),
+ ("one-design","film","One Design: one picture, four shapes","One portrait splits on the beat into square, portrait, story and landscape. Vertical concept.","saas shorts motion"),
+ ("petrichor","film","Petrichor: nobody forwarded anything","A customer note gets stuck between two teams, then the columns close and it reaches all three. Concept film.","saas motion"),
+ ("thalassomania","film","Thalassomania: count again","Four crew on a trawler at night, a lamp bursts, and there is one person too many. Pixel art game trailer idea. Concept.","trailers animation motion"),
+ ("new-norm","film","New Norm: better mental health","Handwriting turns into three clear points and two simple phone screens. Vertical concept.","saas apps shorts"),
  ("coprod","film","coprod: one bus, one robot","Loose cables pull into one line, four modules click on, and a robot gets up. Concept film.","hardware 3d motion"),
  ("circuit-ninja","film","CircuitNinja: from ZIP to board","A ZIP goes in, the layers are checked, the copper draws itself and the board ships. Concept film.","hardware 3d motion"),
  ("sunfi","film","SunFi: every payment lifts the shop","A deposit lands on the noisy generator, the panels go up and six monthly blocks stack under a small shop. Vertical 3D explainer, made in Blender. Concept.","3d animation ads motion"),
