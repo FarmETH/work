@@ -7,6 +7,7 @@ SAMPLES = [
  ("coprod","film","coprod: one bus, one robot","Loose cables pull into one line, four modules click on, and a robot gets up. Concept film.","hardware 3d motion"),
  ("circuit-ninja","film","CircuitNinja: from ZIP to board","A ZIP goes in, the layers are checked, the copper draws itself and the board ships. Concept film.","hardware 3d motion"),
  ("zyke-band","film","Zyke Band: the loud screen goes dark","A watch full of alerts switches off and becomes a plain band. Vertical concept.","shorts ads hardware"),
+ ("oceanphos","film","Who was he? The 1971 hijacking","A report page, a timeline, a map and the buried money tell the D. B. Cooper case, each on the narrator's word. Self-made documentary sample.","youtube maps motion"),
  ("sallea","film","sallea: print, wrap, wash","A salt core is printed, wrapped in carbon fibre and dissolved, and a hollow part is left. Concept film.","3d hardware motion"),
  ("polden-trailer","film","Before the Tide: game trailer","Gameplay trailer for my own small prototype: ring five bells before the wave comes back. In Russian, and the game is playable on its page.","trailers 3d animation"),
  ("parga-japon","film","Spain to Japan, stop by stop","A paper map, a flight to Tokyo and a train to Kyoto, Osaka and Hiroshima. Self-made sample, in Spanish.","maps motion animation"),

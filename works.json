@@ -54,6 +54,24 @@
   "new": true
  },
  {
+  "id": "concepts-oceanphos-film-mp4",
+  "kind": "v",
+  "src": "concepts/oceanphos/film.mp4",
+  "title": "Who was he? The 1971 hijacking",
+  "note": "A report page, a timeline, a map and the buried money tell the D. B. Cooper case, each on the narrator's word. Self-made documentary sample.",
+  "link": "concepts/oceanphos/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 44.6,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "maps",
+   "motion"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-sallea-film-mp4",
   "kind": "v",
   "src": "concepts/sallea/film.mp4",
