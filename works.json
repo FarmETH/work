@@ -1,5 +1,57 @@
 [
  {
+  "id": "concepts-webinar-landing",
+  "kind": "p",
+  "src": "concepts/webinar-landing/",
+  "title": "A webinar page with a ticket that tears off",
+  "note": "The guest signs up, gets a ticket with their name and saves the date to a calendar. In Russian. Concept.",
+  "link": "concepts/webinar-landing/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-quiet-studio",
+  "kind": "p",
+  "src": "concepts/quiet-studio/",
+  "title": "An hour without calls",
+  "note": "One thought per screen, and a clock whose hand moves as you read. In Russian. Concept.",
+  "link": "concepts/quiet-studio/",
+  "w": 16,
+  "h": 10,
+  "dur": 0,
+  "vertical": false,
+  "tags": [
+   "web",
+   "motion"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-limitless-living-film-mp4",
+  "kind": "v",
+  "src": "concepts/limitless-living/film.mp4",
+  "title": "January 1st isn't a deadline",
+  "note": "A red stamp cracks and a plant grows through the calendar page. Vertical idea for a podcast's new season. Concept.",
+  "link": "concepts/limitless-living/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 11.6,
+  "vertical": true,
+  "tags": [
+   "shorts",
+   "motion",
+   "ads"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-car-vlog-opening-film-mp4",
   "kind": "v",
   "src": "concepts/car-vlog-opening/film.mp4",
