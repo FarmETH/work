@@ -8,6 +8,7 @@ SAMPLES = [
     ("sunnie-lane","film","A flower falls in, a gift comes out","A flower goes into the press and becomes a bookmark, a magnet and a lamp. The page is a book you can press flowers in. Concept.","3d ads ecommerce"),
     ("promorte-prop","film","Warden's Bell: from card to game prop","A bell shrine stands up out of a playing card, then shows its clay, wireframe and small sizes. Made in Blender, with the model to turn on the page. Concept.","3d animation"),
     ("helpage-sample","film","She brings her own chair","Cut-paper film about older people and who gets to decide before the next disaster. 15 seconds. Concept.","animation motion"),
+    ("deadair","film","DEADAIR: the red lights look back","A cheerful hiring poster, a power cut, and a radio tower that is watching you. 14-second horror game trailer idea. Concept.","trailers 3d"),
     ("outlands","film","Outlands: your neighbor found explosives","A cabin goes up wall by wall, then the neighbor comes through one. 13-second survival game trailer idea. Concept.","trailers 3d animation"),
     ("hostile-mars","film","Hostile Mars: 19 January","Attacking robots are crushed, rebuilt as a turret and turned on their own side. 13-second vertical launch-date teaser idea. Concept.","trailers shorts 3d"),
  ("solcor-cables","film","No cable, no sound","A 14-second 3D booth film for coiled guitar cables. On the page it stays silent until you plug a cable into the amp. Concept.","hardware 3d ads"),

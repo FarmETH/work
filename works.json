@@ -70,6 +70,23 @@
   "new": true
  },
  {
+  "id": "concepts-deadair-film-mp4",
+  "kind": "v",
+  "src": "concepts/deadair/film.mp4",
+  "title": "DEADAIR: the red lights look back",
+  "note": "A cheerful hiring poster, a power cut, and a radio tower that is watching you. 14-second horror game trailer idea. Concept.",
+  "link": "concepts/deadair/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 13.8,
+  "vertical": false,
+  "tags": [
+   "trailers",
+   "3d"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-outlands-film-mp4",
   "kind": "v",
   "src": "concepts/outlands/film.mp4",
