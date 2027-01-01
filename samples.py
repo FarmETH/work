@@ -6,7 +6,12 @@ Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped 
 SAMPLES = [
 ("wakaeat", "film", "One dish, three sides", "A 14-second 3D film for a food delivery app: one plate of jollof rice is ordered on a phone, cooked, carried by a rider and opened at the door. Vertical concept.", "shorts ads apps"),
 ("marine-doggy", "film", "Three sizes for different strides", "A 13-second 3D booth film: a small dog walks in the water, then the tank grows for bigger dogs.", "3d hardware ads"),
-("taperec", "film", "Eject. Pull. Swap.", "A 13-second vertical app film: a cassette is swapped, the REC key goes down and the reels turn.", "apps motion shorts"),
+("starposure", "film", "From a map pin to the Milky Way", "A 13-second film for a night sky app: a pin lands, the camera drops to the ground and the stars turn.", "apps motion 3d"),
+    ("witch-shop", "film", "Your first customer is here", "A 13-second game trailer idea: a cauldron warms up, bottles land on the shelves and a polite dragon walks in.", "trailers 3d animation"),
+    ("oat-paw", "film", "Old jeans, new bandana", "A 12-second vertical film for a dog brand: old jeans become a bandana and a carrot becomes jerky.", "ads ecommerce shorts"),
+    ("elite-golf-sleeve", "film", "One click, one dry grip", "A 13-second vertical product film: morning dew, a magnet that closes with one click, and a dry golf grip.", "ads 3d shorts"),
+    ("care-mojo", "film", "A settled day", "A calm 13-second film for three home care devices that wake up with the morning light.", "hardware 3d motion"),
+    ("taperec", "film", "Eject. Pull. Swap.", "A 13-second vertical app film: a cassette is swapped, the REC key goes down and the reels turn.", "apps motion shorts"),
 ("hiss-cards", "film", "Let the cats out", "A 13-second 2D cartoon for a card game: one smug cat, one card, then chaos.", "animation ads shorts"),
 ("hotel-simulator", "film", "Hello, Hotelier", "A 12-second 3D trailer idea: one bare motel room fills up on the beat, then the whole motel lights up.", "trailers 3d animation"),
 ("natural-oddity", "film", "It's nuts!", "A 12-second vertical film for a chocolate launch: falling nuts turn into a smooth chocolate wave.", "ads 3d shorts"),

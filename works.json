@@ -36,6 +36,96 @@
   "new": true
  },
  {
+  "id": "concepts-starposure-film-mp4",
+  "kind": "v",
+  "src": "concepts/starposure/film.mp4",
+  "title": "From a map pin to the Milky Way",
+  "note": "A 13-second film for a night sky app: a pin lands, the camera drops to the ground and the stars turn.",
+  "link": "concepts/starposure/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 12.8,
+  "vertical": false,
+  "tags": [
+   "apps",
+   "motion",
+   "3d"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-witch-shop-film-mp4",
+  "kind": "v",
+  "src": "concepts/witch-shop/film.mp4",
+  "title": "Your first customer is here",
+  "note": "A 13-second game trailer idea: a cauldron warms up, bottles land on the shelves and a polite dragon walks in.",
+  "link": "concepts/witch-shop/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 13.0,
+  "vertical": false,
+  "tags": [
+   "trailers",
+   "3d",
+   "animation"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-oat-paw-film-mp4",
+  "kind": "v",
+  "src": "concepts/oat-paw/film.mp4",
+  "title": "Old jeans, new bandana",
+  "note": "A 12-second vertical film for a dog brand: old jeans become a bandana and a carrot becomes jerky.",
+  "link": "concepts/oat-paw/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.6,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "ecommerce",
+   "shorts"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-elite-golf-sleeve-film-mp4",
+  "kind": "v",
+  "src": "concepts/elite-golf-sleeve/film.mp4",
+  "title": "One click, one dry grip",
+  "note": "A 13-second vertical product film: morning dew, a magnet that closes with one click, and a dry golf grip.",
+  "link": "concepts/elite-golf-sleeve/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 12.6,
+  "vertical": true,
+  "tags": [
+   "ads",
+   "3d",
+   "shorts"
+  ],
+  "new": true
+ },
+ {
+  "id": "concepts-care-mojo-film-mp4",
+  "kind": "v",
+  "src": "concepts/care-mojo/film.mp4",
+  "title": "A settled day",
+  "note": "A calm 13-second film for three home care devices that wake up with the morning light.",
+  "link": "concepts/care-mojo/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 13.333333,
+  "vertical": false,
+  "tags": [
+   "hardware",
+   "3d",
+   "motion"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-taperec-film-mp4",
   "kind": "v",
   "src": "concepts/taperec/film.mp4",
