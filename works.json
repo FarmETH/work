@@ -1903,7 +1903,6 @@
   "vertical": false,
   "tags": [
    "youtube",
-   "ai-video",
    "animation"
   ],
   "new": false
@@ -1921,7 +1920,6 @@
   "vertical": false,
   "tags": [
    "youtube",
-   "ai-video",
    "animation"
   ],
   "new": false
@@ -1938,8 +1936,7 @@
   "dur": 520.633333,
   "vertical": false,
   "tags": [
-   "youtube",
-   "ai-video"
+   "youtube"
   ],
   "new": false
  },
@@ -1955,8 +1952,7 @@
   "dur": 494.0,
   "vertical": false,
   "tags": [
-   "youtube",
-   "ai-video"
+   "youtube"
   ],
   "new": false
  },
@@ -1973,7 +1969,6 @@
   "vertical": false,
   "tags": [
    "youtube",
-   "ai-video",
    "animation"
   ],
   "new": false
