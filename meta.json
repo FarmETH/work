@@ -1,8 +1,10 @@
 {
 "concepts-monsoon-film-mp4": {
 "thumb": "thumbs/concepts-monsoon-film-mp4.jpg",
-"ok": false,
-"err": "not live yet"
+"w": 1920,
+"h": 1080,
+"dur": 15.416667,
+"ok": true
 },
 "concepts-hornet-swarm-film-mp4": {
 "thumb": "thumbs/concepts-hornet-swarm-film-mp4.jpg",
