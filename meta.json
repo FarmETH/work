@@ -1,4 +1,9 @@
 {
+"concepts-monsoon-film-mp4": {
+"thumb": "thumbs/concepts-monsoon-film-mp4.jpg",
+"ok": false,
+"err": "not live yet"
+},
 "concepts-hornet-swarm-film-mp4": {
 "thumb": "thumbs/concepts-hornet-swarm-film-mp4.jpg",
 "w": 1920,
@@ -57,8 +62,10 @@
 },
 "concepts-cs2-odna-katka-film-mp4": {
 "thumb": "thumbs/concepts-cs2-odna-katka-film-mp4.jpg",
-"ok": false,
-"err": "not live yet"
+"w": 1920,
+"h": 1080,
+"dur": 30.866667,
+"ok": true
 },
 "concepts-odna-glava-film-mp4": {
 "thumb": "thumbs/concepts-odna-glava-film-mp4.jpg",

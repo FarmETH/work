@@ -141,6 +141,23 @@
   "new": true
  },
  {
+  "id": "concepts-cs2-odna-katka-film-mp4",
+  "kind": "v",
+  "src": "concepts/cs2-odna-katka/film.mp4",
+  "title": "One more match (Russian)",
+  "note": "Six gaming videos on one page: a CS2 night cut to the beat, a vertical whodunit, a match review with a goose, a horror trailer, a squad story and a PEAK climb. Creative Commons footage, self-made samples.",
+  "link": "concepts/cs2-odna-katka/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 30.866667,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "shorts"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-odna-glava-film-mp4",
   "kind": "v",
   "src": "concepts/odna-glava/film.mp4",
