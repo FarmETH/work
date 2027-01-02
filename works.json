@@ -1891,6 +1891,94 @@
   "new": false
  },
  {
+  "id": "long-films-pompeii-film-mp4",
+  "kind": "v",
+  "src": "long-films/pompeii/film.mp4",
+  "title": "Eighteen hours in Pompeii",
+  "note": "A 9-minute countdown built from still illustrations.",
+  "link": "long-films/pompeii/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 545.231,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "ai-video",
+   "animation"
+  ],
+  "new": false
+ },
+ {
+  "id": "long-films-frozen-world-film-mp4",
+  "kind": "v",
+  "src": "long-films/frozen-world/film.mp4",
+  "title": "The world freezes",
+  "note": "One man gets one extra minute every day. 7 minutes.",
+  "link": "long-films/frozen-world/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 427.541667,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "ai-video",
+   "animation"
+  ],
+  "new": false
+ },
+ {
+  "id": "long-films-anom-film-mp4",
+  "kind": "v",
+  "src": "long-films/anom/film.mp4",
+  "title": "The FBI ran a phone company",
+  "note": "Real press footage cut against an evidence board. 9 minutes.",
+  "link": "long-films/anom/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 520.633333,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "ai-video"
+  ],
+  "new": false
+ },
+ {
+  "id": "long-films-one-bank-account-film-mp4",
+  "kind": "v",
+  "src": "long-films/one-bank-account/film.mp4",
+  "title": "One shared bank account",
+  "note": "A what-if story in a tiny model world. 8 minutes.",
+  "link": "long-films/one-bank-account/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 494.0,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "ai-video"
+  ],
+  "new": false
+ },
+ {
+  "id": "long-films-whale-film-mp4",
+  "kind": "v",
+  "src": "long-films/whale/film.mp4",
+  "title": "Swallowed by a whale",
+  "note": "Second by second in the dark. 9 minutes.",
+  "link": "long-films/whale/",
+  "w": 1920,
+  "h": 1080,
+  "dur": 522.132,
+  "vertical": false,
+  "tags": [
+   "youtube",
+   "ai-video",
+   "animation"
+  ],
+  "new": false
+ },
+ {
   "id": "zhe05wf-ajy",
   "kind": "y",
   "src": "zhe05wf_AjY",

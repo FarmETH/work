@@ -20,6 +20,11 @@ CATS = {
 }
 BRANCHES=["Video","Motion","3D","Web & brand"]
 TAGS = {
+ "long-films/pompeii/film.mp4":"youtube ai-video animation",
+ "long-films/frozen-world/film.mp4":"youtube ai-video animation",
+ "long-films/anom/film.mp4":"youtube ai-video",
+ "long-films/one-bank-account/film.mp4":"youtube ai-video",
+ "long-films/whale/film.mp4":"youtube ai-video animation",
  "tosco-showreel/videos/lumi-the-last-letter.mp4":"animation youtube",
  "tosco-showreel/videos/why-musk-spacex-shares.mp4":"animation youtube motion lessons",
  "tosco042/lake-at-dawn/final.mp4":"motion 3d animation",

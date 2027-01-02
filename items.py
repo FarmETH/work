@@ -20,6 +20,11 @@ CATS = [
   ("p","explainer-videos/","Explainer editing","Screen recordings cut to the voice, animated openings.","explainer-videos/"),
  ]),
  ("editing","YouTube, Shorts & video editing","Shorts, Reels and long-form edits: captions, punch-ins, B-roll, sound.",[
+  ("v","long-films/pompeii/film.mp4","Eighteen hours in Pompeii","A 9-minute countdown built from still illustrations.","long-films/pompeii/"),
+  ("v","long-films/frozen-world/film.mp4","The world freezes","One man gets one extra minute every day. 7 minutes.","long-films/frozen-world/"),
+  ("v","long-films/anom/film.mp4","The FBI ran a phone company","Real press footage cut against an evidence board. 9 minutes.","long-films/anom/"),
+  ("v","long-films/one-bank-account/film.mp4","One shared bank account","A what-if story in a tiny model world. 8 minutes.","long-films/one-bank-account/"),
+  ("v","long-films/whale/film.mp4","Swallowed by a whale","Second by second in the dark. 9 minutes.","long-films/whale/"),
   ("y","zhe05wf_AjY","The perfect device? (live Short)","On my channel @You_JustBuiltIt: 1.5K views in its first four days.","https://youtube.com/shorts/zhe05wf_AjY"),
   ("y","fWY6jGCh9sA","Impossibly Built (live Short)","Nature-engineering Shorts on my channel, 1.2K+ views each.","https://www.youtube.com/@ImpossiblyBuiltTV"),
   ("v","new-shorts/v/skeleton.mp4","Your skeleton just left without you","Cartoon science Short for my own channel, not posted yet.","new-shorts/"),
