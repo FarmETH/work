@@ -55,6 +55,11 @@
 "dur": 13.928563,
 "ok": true
 },
+"concepts-cs2-odna-katka-film-mp4": {
+"thumb": "thumbs/concepts-cs2-odna-katka-film-mp4.jpg",
+"ok": false,
+"err": "not live yet"
+},
 "concepts-odna-glava-film-mp4": {
 "thumb": "thumbs/concepts-odna-glava-film-mp4.jpg",
 "w": 1080,
