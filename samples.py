@@ -12,6 +12,7 @@ SAMPLES = [
     ("outlands","film","Outlands: your neighbor found explosives","A cabin goes up wall by wall, then the neighbor comes through one. 13-second survival game trailer idea. Concept.","trailers 3d animation"),
     ("hostile-mars","film","Hostile Mars: 19 January","Attacking robots are crushed, rebuilt as a turret and turned on their own side. 13-second vertical launch-date teaser idea. Concept.","trailers shorts 3d"),
  ("solcor-cables","film","No cable, no sound","A 14-second 3D booth film for coiled guitar cables. On the page it stays silent until you plug a cable into the amp. Concept.","hardware 3d ads"),
+ ("odna-glava","film","One chapter (Russian)","A 19-second quiet Reel: she promises herself one chapter at 20:40 and is still reading at 03:12. Free stock and Creative Commons footage. Self-made sample.","shorts"),
  ("electro-reel","film","Why does hair grow back? (Russian)","13-second vertical explainer: cut, regrow, dive to the root, one spark. Self-made concept with big captions.","shorts animation"),
 ("wakaeat", "film", "One dish, three sides", "A 14-second 3D film for a food delivery app: one plate of jollof rice is ordered on a phone, cooked, carried by a rider and opened at the door. Vertical concept.", "shorts ads apps"),
 ("marine-doggy", "film", "Three sizes for different strides", "A 13-second 3D booth film: a small dog walks in the water, then the tank grows for bigger dogs.", "3d hardware ads"),

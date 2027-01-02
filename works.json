@@ -141,6 +141,22 @@
   "new": true
  },
  {
+  "id": "concepts-odna-glava-film-mp4",
+  "kind": "v",
+  "src": "concepts/odna-glava/film.mp4",
+  "title": "One chapter (Russian)",
+  "note": "A 19-second quiet Reel: she promises herself one chapter at 20:40 and is still reading at 03:12. Free stock and Creative Commons footage. Self-made sample.",
+  "link": "concepts/odna-glava/",
+  "w": 1080,
+  "h": 1920,
+  "dur": 19.3,
+  "vertical": true,
+  "tags": [
+   "shorts"
+  ],
+  "new": true
+ },
+ {
   "id": "concepts-electro-reel-film-mp4",
   "kind": "v",
   "src": "concepts/electro-reel/film.mp4",
