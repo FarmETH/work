@@ -4,6 +4,7 @@ Strongest first: this order is the order on every page. The first category is th
 Categories: shorts youtube talking-head ads trailers ai-video | motion animation lessons maps saas apps | 3d hardware | web ecommerce brand
 Then run ./rebuild.sh (see README.md). A sample that is not live yet is skipped with a warning."""
 SAMPLES = [
+    ("monsoon","film","What does rain smell like?","An invented perfume in the rain: citrus, jasmine and patchouli fall around the bottle, one colour each. Modelled and animated in Blender, with a box design and a page to explore. Concept.","3d ads brand"),
     ("hornet-swarm","film","A swarm at hole 13","Hornets pour out of a mini golf windmill and one bumps the lens, then the shot is taken apart layer by layer. Made in Blender. Self-made test.","3d animation trailers"),
     ("sunnie-lane","film","A flower falls in, a gift comes out","A flower goes into the press and becomes a bookmark, a magnet and a lamp. The page is a book you can press flowers in. Concept.","3d ads ecommerce"),
     ("promorte-prop","film","Warden's Bell: from card to game prop","A bell shrine stands up out of a playing card, then shows its clay, wireframe and small sizes. Made in Blender, with the model to turn on the page. Concept.","3d animation"),
